@@ -1,0 +1,1422 @@
+[
+  [
+    [
+      "击杀 西拉克",
+      "进入 areaid1_1_town ;; 獅眼守望"
+    ],
+    [
+      "(img:quest) 塔格拉: <大門口的敵人>",
+      "进入 areaid1_1_2 ;; 暮光海灘"
+    ],
+    [
+      "开荒: 激活 (img:waypoint)",
+      "进入 areaid1_1_3 ;; 炙熱鹽沼"
+    ],
+    [
+      "沿水流寻找 (img:quest) (quest:3_個雕文)",
+      "进入 (img:quest) areaid1_1_4_1 ;; 海潮地穴"
+    ],
+    {
+      "condition": [
+        "league-start",
+        "yes"
+      ],
+      "lines": [
+        "(img:waypoint) 前往 areaid1_1_2 ;; 暮光海灘",
+        "进入 areaid1_1_2a ;; 海潮孤島"
+      ]
+    },
+    {
+      "condition": [
+        "league-start",
+        "yes"
+      ],
+      "lines": [
+        "沿墙的 (img:6) 侧前进",
+        "(hint)__ 看到高台后，沿 (img:2) 侧前进",
+        "击杀 酷寒之使，取得 (quest:寶箱) (lvl:4)",
+        "(color:cc99ff)重登: areaid1_1_town ;; 獅眼守望"
+      ]
+    },
+    {
+      "condition": [
+        "league-start",
+        "yes"
+      ],
+      "lines": [
+        "(img:quest) 塔格拉: <打破鳥蛋>、<打破鳥蛋>",
+        "(img:quest) 奈莎: <醫者之心>",
+        "(img:waypoint) 前往 areaid1_1_4_1 ;; 海潮地穴"
+      ]
+    },
+    [
+      "小号: (color:ff00ff)在 (img:hideout) (color:fec076)你的藏身处 购买技能石 || 莉莉: <醫者之心>、<打破鳥蛋>、<打破鳥蛋> ;; 仅导入 PoB 后显示",
+      "找到并进入 areaid1_1_4_0 ;; 水聲之淵",
+      "(hint)__ 在 (color:cc99ff)桥 前走 (img:6) / (img:1)，少数为 (img:3)"
+    ],
+    [
+      "找到并 击杀 黑淵危機（精华）",
+      "(hint)__ (color:cc99ff)起点 与 arena:黑淵危機位于对角",
+      "使用 (img:arena) 船前往: areaid1_1_4_1 ;; 海潮地穴"
+    ],
+    [
+      "进入附近的 areaid1_1_5 ;; 沉寂海崖"
+    ],
+    [
+      "沿墙前往 areaid1_1_6 ;; 碎岩山坡",
+      "(hint)__ 安全路线: 沿悬崖走"
+    ],
+    [
+      "沿边缘前往 areaid1_1_7_1 ;; 禁靈之獄下層",
+      "开荒: (img:waypoint) 前往 areaid1_1_town (img:town) ;; 獅眼守望"
+    ],
+    {
+      "condition": [
+        "league-start",
+        "yes"
+      ],
+      "lines": [
+        "(img:quest) 塔格拉: (quest:天賦之書) ;; 黑淵危機",
+        "(img:quest) 奈莎: <衝出監牢>",
+        "(img:waypoint) 前往 areaid1_1_7_1 ;; 禁靈之獄下層"
+      ]
+    },
+    [
+      "开荒: 完成 (img:lab) 试炼",
+      "(hint)__ 通常在区域的 (img:1) 方向",
+      "进入 areaid1_1_7_2 ;; 禁靈之獄上層"
+    ],
+    [
+      "开荒: 可选: 寻找药剂师的保险箱",
+      "(hint)__ 可能掉落水銀藥劑",
+      "击杀 典獄長布魯特斯 (lvl:8-10)",
+      "(color:cc99ff)重登: areaid1_1_town ;; 獅眼守望"
+    ],
+    [
+      "小号: (img:quest) 奈莎: <衝出監牢>",
+      "小号: (img:quest) 塔格拉: (quest:天賦之書) ;; 黑淵危機",
+      "(img:quest) 塔格拉: <衝出監牢>",
+      "开荒: 可选: 有多余水銀藥劑? (color:cc99ff)商店配方:",
+      "(hint)__ 水銀藥劑 + 增幅石 +（移速）鞋子",
+      "(img:waypoint) 前往 areaid1_1_8 ;; 監獄大門"
+    ],
+    [
+      "道路旁的高台通往密道",
+      "沿墙前往 areaid1_1_9 ;; 魅影船墓"
+    ],
+    [
+      "沿墙走，(color:ff00ff)找到_2 个 (img:arena) 出口:",
+      "(hint)_ - 若先到 (color:cc99ff)瀑布洞穴: (img:in-out2) (color:ffffff)前往 (img:waypoint) || 进入 (img:arena) 船...",
+      "(hint)_ - 否则: 开启 (img:portal) || 进入 (img:arena) 瀑布洞穴，再用 (img:waypoint) 前往 (img:town)",
+      "（进入 (img:portal)，）进入 areaid1_1_9a ;; 魅影船墓瀑布洞穴；沿墙走，寻找 (img:arena) (color:99ccff)瀑布洞穴 与 (img:arena) 洞窟:"
+    ],
+    [
+      "寻找 (img:quest) (quest:奴隸少女) , 取得 (quest:不滅之火)",
+      "(hint)__ (color:cc99ff)起点 与 (quest:少女) 位于对角",
+      "进入 areaid1_1_9 ;; 魅影船墓"
+    ],
+    [
+      "击杀 費爾船長",
+      "(color:cc99ff)重登: areaid1_1_town ;; 獅眼守望"
+    ],
+    [
+      "(img:quest) 畢斯特: (quest:天賦之書)",
+      "(img:quest) 奈莎: <海妖之歌>",
+      "(img:waypoint) 前往 areaid1_1_11_1 ;; 怨忿之窟"
+    ],
+    [
+      "找到并进入 areaid1_1_11_2 ;; 忿怒山洞",
+      "(hint)__ 水流方向指向入口"
+    ],
+    [
+      "进入 (img:arena) 巢穴，击杀 海妖莫薇兒 (lvl:11-13)",
+      "(hint)__ 水流方向指向入口",
+      "进入 areaid1_2_1 ;; 南部森林"
+    ]
+  ],
+  [
+    [
+      "沿墙可到达 areaid1_2_town ;; 森林營地"
+    ],
+    [
+      "沿 (img:1) 方向前往 areaid1_2_2 ;; 前哨原野"
+    ],
+    [
+      "开荒: 可选: (color:8787fe)药剂 / <腰帶>: 找到 (img:arena) 獸穴并开启 (img:portal) ;; 獸穴",
+      "(hint)__ 通常位于道路附近",
+      "沿道路前进: areaid1_2_3 ;; 危機叉路"
+    ],
+    [
+      "沿道路激活 (img:waypoint)",
+      "开荒: 可选: (color:8787fe)药剂 / <腰帶>: 使用 (img:waypoint) 回到 (img:town)，进入 (img:portal)",
+      "(hint)__ 进入 (img:arena) (color:ffffff)寻找 arena:野兽 || (color:cc99ff)重登: (img:quest) 伊娜",
+      "沿 (img:7) 方向前往: areaid1_2_6_1 ;; 罪孽之殿：第一層"
+    ],
+    [
+      "进入 areaid1_2_6_2 ;; 罪孽之殿：第二層",
+      "(hint)__ 中央的 (img:waypoint) 指向出口"
+    ],
+    [
+      "开荒: 完成 (img:lab) 试炼",
+      "击杀 不死費德利塔斯 (lvl:14-15) || 拾取 (img:quest) (quest:邪影寶石)",
+      "(hint)__ (color:cc99ff)起点 与 (color:cc99ff)arena: 位于对角",
+      "(color:cc99ff)重登: areaid1_2_town ;; 森林營地"
+    ],
+    [
+      "(img:quest) 古斯特: <黑色入侵者>",
+      "(img:quest) 赫蓮娜: <邀请至藏身處>",
+      "沿 (img:5) 方向前往 areaid1_2_7 ;; 河道"
+    ],
+    [
+      "沿道路激活 (img:waypoint)",
+      "沿道路前往 areaid1_2_9 ;; 西部密林"
+    ],
+    [
+      "沿道路激活 (img:waypoint)",
+      "进入 areaid1_2_10 ;; 織網者巢穴",
+      "(hint)__ 搜索没有 (img:waypoint) 的一侧"
+    ],
+    [
+      "击杀 巨蛛之母，取得 (quest:馬雷葛蘿的尖刺) (lvl:16)",
+      "(hint)__ 沿 (img:6) 侧边走；若未找到",
+      "(hint)__ 继续沿 (img:6) 或 (img:4)，再向 (img:1) 走",
+      "(color:cc99ff)重登: areaid1_2_town ;; 森林營地"
+    ],
+    {
+      "condition": [
+        "bandit",
+        [
+          "none",
+          "alira",
+          "oak"
+        ]
+      ],
+      "lines": [
+        "(img:quest) 斯克: <清理蜘蛛>",
+        "(img:waypoint) 前往 areaid1_2_3 ;; 危機叉路"
+      ]
+    },
+    {
+      "condition": [
+        "bandit",
+        [
+          "none",
+          "alira",
+          "oak"
+        ]
+      ],
+      "lines": [
+        "沿 (img:1) 方向前往 areaid1_2_4 ;; 河畔斷橋"
+      ]
+    },
+    {
+      "condition": [
+        "bandit",
+        [
+          "none",
+          "alira",
+          "oak"
+        ]
+      ],
+      "lines": [
+        "沿道路前进",
+        "开荒: 可选: 首饰 + 3 名盗贼流放者",
+        "(hint)__ 在 (img:waypoint) 附近寻找 (color:cc99ff)遗迹",
+        "(color:red)击杀 arena:克雷頓，取得 (quest:項鍊)",
+        "(color:cc99ff)重登: areaid1_2_town ;; 森林營地"
+      ]
+    },
+    {
+      "condition": [
+        "bandit",
+        [
+          "kraityn"
+        ]
+      ],
+      "lines": [
+        "(img:quest) 斯克: <清理蜘蛛>",
+        "(img:waypoint) 前往 areaid1_2_7 ;; 河道"
+      ]
+    },
+    {
+      "condition": [
+        "bandit",
+        [
+          "none",
+          "alira"
+        ]
+      ],
+      "lines": [
+        "(img:waypoint) 前往 areaid1_2_7 ;; 河道"
+      ]
+    },
+    {
+      "condition": [
+        "bandit",
+        [
+          "none",
+          "alira",
+          "kraityn"
+        ]
+      ],
+      "lines": [
+        "沿两根石柱之间的小径前进",
+        "进入 areaid1_2_12 ;; 濕地"
+      ]
+    },
+    {
+      "condition": [
+        "bandit",
+        [
+          "none",
+          "alira",
+          "kraityn"
+        ]
+      ],
+      "lines": [
+        "(color:red)击杀 arena:歐克，取得 (quest:項鍊)",
+        "找到 (img:waypoint): areaid1_2_9 ;; 西部密林",
+        "(hint)__ 通常在 (img:7) 或 (img:1)，少数在 (img:5)"
+      ]
+    },
+    {
+      "condition": [
+        "bandit",
+        [
+          "oak"
+        ]
+      ],
+      "lines": [
+        "(img:waypoint) 前往 areaid1_2_9 ;; 西部密林"
+      ]
+    },
+    {
+      "condition": [
+        "bandit",
+        [
+          "none",
+          "kraityn",
+          "oak"
+        ]
+      ],
+      "lines": [
+        "找到并 (color:red)击杀 arena:阿莉亞，取得 (quest:項鍊)",
+        "(hint)__ 搜索有 (img:waypoint) 的一侧",
+        "向 (img:5) 前进，击杀 阿特力隊長 || 摧毁 (img:quest) (quest:封印)",
+        "(color:cc99ff)重登: areaid1_2_town ;; 森林營地"
+      ]
+    },
+    {
+      "condition": [
+        "bandit",
+        [
+          "alira"
+        ]
+      ],
+      "lines": [
+        "找到并 (quest:幫助) arena:阿莉亞，取得 (quest:巨靈之印)",
+        "(hint)__ 搜索有 (img:waypoint) 的一侧",
+        "向 (img:5) 前进，击杀 阿特力隊長 || 摧毁 (img:quest) (quest:封印)",
+        "(color:cc99ff)重登: areaid1_2_town ;; 森林營地"
+      ]
+    },
+    {
+      "condition": [
+        "bandit",
+        [
+          "none"
+        ]
+      ],
+      "lines": [
+        "(img:quest) 艾米爾: (quest:巨靈之印)",
+        "(img:waypoint) 前往 areaid1_1_town (img:town) ;; 獅眼守望"
+      ]
+    },
+    {
+      "condition": [
+        "bandit",
+        [
+          "alira",
+          "kraityn",
+          "oak"
+        ]
+      ],
+      "lines": [
+        "(img:waypoint) 前往 areaid1_1_town (img:town) ;; 獅眼守望"
+      ]
+    },
+    {
+      "condition": [
+        "bandit",
+        [
+          "kraityn"
+        ]
+      ],
+      "lines": [
+        "(img:quest) 畢斯特: (quest:天賦之書)",
+        "(img:waypoint) 前往 areaid1_2_3 ;; 危機叉路"
+      ]
+    },
+    {
+      "condition": [
+        "bandit",
+        [
+          "kraityn"
+        ]
+      ],
+      "lines": [
+        "沿 (img:1) 方向前往 areaid1_2_4 ;; 河畔斷橋"
+      ]
+    },
+    {
+      "condition": [
+        "bandit",
+        [
+          "kraityn"
+        ]
+      ],
+      "lines": [
+        "沿道路前进",
+        "开荒: 可选: 首饰 + 3 名盗贼流放者",
+        "(hint)__ 在 (img:waypoint) 附近寻找 (color:cc99ff)遗迹",
+        "(quest:幫助) (color:ff8111)克雷頓，取得 (quest:巨靈之印)",
+        "(color:cc99ff)重登: areaid1_1_town ;; 獅眼守望"
+      ]
+    },
+    {
+      "condition": [
+        "bandit",
+        [
+          "oak"
+        ]
+      ],
+      "lines": [
+        "(img:quest) 畢斯特: <開路先鋒>",
+        "(img:waypoint) 前往 areaid1_2_7 ;; 河道"
+      ]
+    },
+    {
+      "condition": [
+        "bandit",
+        [
+          "oak"
+        ]
+      ],
+      "lines": [
+        "沿两根石柱之间的小径前进",
+        "进入 areaid1_2_12 ;; 濕地"
+      ]
+    },
+    {
+      "condition": [
+        "bandit",
+        [
+          "oak"
+        ]
+      ],
+      "lines": [
+        "找到并 (quest:幫助) arena:歐克，取得 (quest:巨靈之印)",
+        "找到 (img:waypoint): areaid1_2_3 ;; 危機叉路",
+        "(hint)__ 通常在 (img:7) 或 (img:1)，少数在 (img:5)"
+      ]
+    },
+    {
+      "condition": [
+        "bandit",
+        [
+          "none",
+          "alira"
+        ]
+      ],
+      "lines": [
+        "(img:quest) 畢斯特: (quest:天賦之書)",
+        "(img:waypoint) 前往 areaid1_2_3 ;; 危機叉路"
+      ]
+    },
+    {
+      "condition": [
+        "bandit",
+        [
+          "kraityn"
+        ]
+      ],
+      "lines": [
+        "(img:waypoint) 前往 areaid1_2_3 ;; 危機叉路"
+      ]
+    },
+    [
+      "沿 (img:3) 方向前往 areaid1_2_15 ;; 墮道遺跡",
+      "沿道路前往 areaid1_2_5_1 ;; 靜謐陵墓 1 樓"
+    ],
+    [
+      "开荒: 完成 (img:lab) 试炼",
+      "找到并进入 areaid1_2_5_2 ;; 靜謐陵墓 2 樓",
+      "(hint)__ (color:cc99ff)起点 与 (color:cc99ff)出口 位于对角"
+    ],
+    [
+      "找到 (img:quest) (quest:祭壇) , 取得 (quest:黃金之手)",
+      "(hint)__ (color:cc99ff)起点 与 (quest:祭壇) 位于对角",
+      "使用 (img:portal) 前往 areaid1_2_town ;; 森林營地"
+    ],
+    [
+      "(img:quest) 伊娜: (quest:天賦之書)",
+      "(img:waypoint) 前往 areaid1_2_12 ;; 濕地"
+    ],
+    [
+      "清除 (img:quest) (quest:樹根) : areaid1_2_11 ;; 瓦爾廢墟"
+    ],
+    [
+      "找到并进入 areaid1_2_8 ;; 北部密林",
+      "(hint)_ - 区域通常呈 S 形或 V 形",
+      "(hint)_ - (color:cc99ff)少数: 区域呈向外螺旋"
+    ],
+    [
+      "沿 (img:7) 侧边可到达 areaid1_2_14_2 ;; 瀑布洞穴"
+    ],
+    [
+      "找到并进入 areaid1_2_14_3 ;; 古金字塔",
+      "小号: (hint)__ 经过 (img:waypoint) 后，在 (img:7) / (img:0) / (img:1) 角落",
+      "开荒: (hint)_ - 经过 (img:waypoint) 后，在 (img:7) / (img:0) / (img:1) 角落",
+      "开荒: (hint)_ - (img:craft): 位于另一角落（暗门）"
+    ],
+    [
+      "在 (img:arena) 顶层 击杀 瓦尔超灵 (lvl:20-22)",
+      "(hint)_ - 第一个 (img:arena) 位于随机角落",
+      "(hint)_ - 之后位于相对的角落",
+      "(color:cc99ff)重登: 用 (img:waypoint) 前往 areaid1_3_1 ;; 薩恩城廢墟"
+    ]
+  ],
+  [
+    [
+      "开荒: 向 (img:3) 前进并解锁 (img:craft) 工艺配方",
+      "向 (img:7) 前进，救出 (img:quest) 卡爾麗莎",
+      "沿 (img:5) 方向前往 areaid1_3_town ;; 薩恩營地"
+    ],
+    [
+      "进入 areaid1_3_2 ;; 貧民窟",
+      "找到并进入 areaid1_3_3_1 ;; 火葬場",
+      "(hint)__ (color:cc99ff)起点 与 (color:cc99ff)出口 位于对角"
+    ],
+    [
+      "开荒: 完成 (img:lab) 试炼",
+      "击杀 派蒂 || 拾取 (img:quest) (quest:托爾曼的手鐲)",
+      "(color:cc99ff)重登: areaid1_3_town ;; 薩恩營地"
+    ],
+    [
+      "(img:quest) 馬拉莫: <迷失的愛情>",
+      "(img:quest) 卡爾麗莎: (quest:下水道鑰匙)",
+      "进入 areaid1_3_2 ;; 貧民窟"
+    ],
+    [
+      "打开 (img:quest) (quest:鐵柵欄) , 进入 areaid1_3_10_1 ;; 下水道迷宮"
+    ],
+    [
+      "沿 (img:7) 方向寻找 (img:quest) (quest:半身像) || 激活 (img:waypoint)",
+      "找到 (img:quest) (quest:半身像) , (color:cc99ff)检查房间:",
+      "(hint)_ - 大房间? (img:quest) (quest:第_3_個半身像) 位于 (img:7)",
+      "(hint)_ - 小房间? (img:quest) (quest:第_3_個半身像) 位于 (img:2)",
+      "沿 (img:0) 方向前往 areaid1_3_5 ;; 市集地帶"
+    ],
+    [
+      "沿 (img:0) 侧边前往 (img:waypoint)",
+      "开荒: 沿 (img:0) 方向前往 areaid1_3_6 ;; 黑石陵墓",
+      "小号: 进入 areaid1_3_7 ;; 激戰廣場",
+      "(hint)__ 搜索各个角落"
+    ],
+    {
+      "condition": [
+        "league-start",
+        "yes"
+      ],
+      "lines": [
+        "完成 (img:lab) 试炼",
+        "(hint)__ (color:cc99ff)起点 与 (img:lab) 位于相邻角落",
+        "(color:cc99ff)重登: areaid1_3_town ;; 薩恩營地"
+      ]
+    },
+    {
+      "condition": [
+        "league-start",
+        "yes"
+      ],
+      "lines": [
+        "(img:quest) 賀根: (quest:天賦之書)",
+        "(hint)__ 若等级 23+: 检查 (color:cc99ff)四连装备",
+        "(img:waypoint) 前往 areaid1_3_5 ;; 市集地帶"
+      ]
+    },
+    {
+      "condition": [
+        "league-start",
+        "yes"
+      ],
+      "lines": [
+        "进入 areaid1_3_7 ;; 激戰廣場",
+        "(hint)__ 搜索各个角落"
+      ]
+    },
+    [
+      "(color:red)若低于 23 级，请先升级",
+      "沿 (img:7) 方向激活 (img:waypoint)，再沿 (img:5) 方向找到 (img:quest) (quest:絲帶線軸)",
+      "沿 (img:7) 方向前往 areaid1_3_9 (lvl:24) ;; 不朽海港"
+    ],
+    [
+      "沿边缘寻找 (img:quest) (quest:奇術硫磺)",
+      "(color:cc99ff)重登: areaid1_3_town ;; 薩恩營地"
+    ],
+    [
+      "小号: (img:quest) 賀根: (quest:天賦之書)",
+      "(img:waypoint) 前往 areaid1_3_7 ;; 激戰廣場"
+    ],
+    [
+      "进入 areaid1_3_8_1 ;; 日耀神殿：第一層",
+      "(hint)__ 沿水道逆流前进",
+      "进入 areaid1_3_8_2 ;; 日耀神殿：第 2 層"
+    ],
+    [
+      "找到 (img:quest) 達拉夫人: <項鍊>、(quest:煉獄之粉)",
+      "开荒: (hint)__ 她旁边的 (img:arena)房间内有 (img:craft)",
+      "(img:waypoint) 前往 areaid1_3_10_1 ;; 下水道迷宮"
+    ],
+    [
+      "烧毁 (img:quest) (quest:不朽障壁)",
+      "进入 areaid1_3_13 ;; 烏旗守衛兵營"
+    ],
+    [
+      "激活 (img:waypoint) || 沿 (img:7) 方向前往 arena:格拉維奇",
+      "沿 (img:7) 方向前往 areaid1_3_14_1 ;; 月影神殿：第一層"
+    ],
+    [
+      "进入 areaid1_3_14_2 ;; 月影神殿：第 2 層",
+      "(hint)_ - 最初的 (color:cc99ff)走廊 指向 (img:7) 或 (img:1)",
+      "(hint)_ - 沿地毯及其朝向前进"
+    ],
+    [
+      "找到并 击杀 派蒂，取得 (quest:皇家鑰匙) (lvl:27)",
+      "(hint)_ - 沿 (color:cc99ff)三段上行楼梯 和单辆货车前进",
+      "小号: (hint)_ - (color:cc99ff)两扇大门 通往竞技场",
+      "开荒: (hint)_ - (color:cc99ff)两扇大门 通往 arena: (img:craft)",
+      "(color:cc99ff)重登: areaid1_3_town ;; 薩恩營地"
+    ],
+    [
+      "(img:quest) 馬拉莫: <剷除左右手>",
+      "(img:quest) 葛里戈: (quest:天賦之書)",
+      "小号: 在 (img:hideout) (color:fec076)藏身处 (color:ff00ff)购买寶石 || 莉莉: <命運之語> ;; 仅导入 PoB 后显示",
+      "(img:waypoint) 前往 areaid1_3_13 ;; 烏旗守衛兵營"
+    ],
+    [
+      "沿 (img:1) 方向前往 areaid1_3_15 ;; 皇家花園"
+    ],
+    {
+      "condition": [
+        "league-start",
+        "yes"
+      ],
+      "lines": [
+        "沿道路激活 (img:waypoint)",
+        "向 (img:1) 和 (img:0) 前进，完成 (img:lab) 试炼",
+        "(color:cc99ff)重登: areaid1_3_town ;; 薩恩營地"
+      ]
+    },
+    {
+      "condition": [
+        "league-start",
+        "yes"
+      ],
+      "lines": [
+        "(img:waypoint) 前往 areaid1_3_15 ;; 皇家花園"
+      ]
+    },
+    {
+      "condition": [
+        "league-start",
+        "yes"
+      ],
+      "lines": [
+        "沿 (img:7) 道路前往 areaid1_3_17_1 ;; 圖書館",
+        "quest-check: <命運之語> ;; 隐藏路径检查"
+      ]
+    },
+    {
+      "condition": [
+        "league-start",
+        "yes"
+      ],
+      "lines": [
+        "找到 (img:waypoint) 和 (color:cc99ff)松动的蜡烛",
+        "进入 areaid1_3_17_2 ;; 檔案室",
+        "quest-check: <命運之語> ;; 隐藏路径检查"
+      ]
+    },
+    {
+      "condition": [
+        "league-start",
+        "yes"
+      ],
+      "lines": [
+        "找到 4 张 (img:quest) (quest:黃金書頁)",
+        "(hint)__ (img:craft): 蜡烛位于狭窄走廊内",
+        "(color:cc99ff)重登: areaid1_3_town ;; 薩恩營地",
+        "quest-check: <命運之語> ;; 隐藏路径检查"
+      ]
+    },
+    {
+      "condition": [
+        "league-start",
+        "yes"
+      ],
+      "lines": [
+        "准备一些通貨",
+        "(img:waypoint) 前往 areaid1_3_17_1 ;; 圖書館",
+        "quest-check: <命運之語> ;; 隐藏路径检查"
+      ]
+    },
+    {
+      "condition": [
+        "league-start",
+        "yes"
+      ],
+      "lines": [
+        "(img:quest) 薩歐賽: <命運之語>",
+        "(img:waypoint) 前往 areaid1_3_15 ;; 皇家花園",
+        "quest-check: <命運之語> ;; 隐藏路径检查"
+      ]
+    },
+    [
+      "小号: 沿道路激活 (img:waypoint)",
+      "提前选项: (img:lab) 普通迷宫",
+      "小号: (hint)__ 区域等级 33 || (color:cc99ff)稍后再选",
+      "开荒: (hint)_ - 区域等级 33 || (color:cc99ff)稍后再选",
+      "开荒: (hint)_ - 使用 (img:waypoint) 前往 (img:town)，进入 areaidlabyrinth_airlock ;; 試煉者廣場",
+      "(color:cc99ff)货车 通往 areaid1_3_18_1 ;; 神權之塔"
+    ],
+    [
+      "到达 areaid1_3_18_2 ;; 神權之塔上層",
+      "(hint)__ (img:arena)楼梯可每隔 90° 生成"
+    ],
+    [
+      "找到 (img:arena) 屋顶，击杀 神主 (lvl:28)",
+      "(hint)__ 布局相同，经过贵族笼子后向 (img:1) 前进",
+      "进入 areaid1_4_1 ;; 水道遺跡"
+    ]
+  ],
+  [
+    [
+      "进入 areaid1_4_town ;; 統治者之殿",
+      "沿 (img:5) 方向前往 areaid1_4_2 ;; 乾涸湖岸"
+    ],
+    [
+      "击杀 福爾，取得 (quest:迪虛瑞特的旗幟) (lvl:30)",
+      "(hint)__ 寻找 (img:help) 图标",
+      "(color:cc99ff)重登: areaid1_4_town ;; 統治者之殿"
+    ],
+    [
+      "进入 areaid1_4_3_1 ;; 漆黑礦坑：第 1 層"
+    ],
+    [
+      "开荒: 找到 (img:craft)",
+      "(hint)__ (color:red)3.29:_已更改或移除?",
+      "进入 areaid1_4_3_2 ;; 漆黑礦坑：第 2 層"
+    ],
+    [
+      "找到 (img:quest) (quest:迪虛瑞特的靈魂)",
+      "(hint)__ 位于主路上，或",
+      "(hint)__ 位于侧边房间或通道内",
+      "进入 areaid1_4_3_3 ;; 水晶礦脈"
+    ],
+    [
+      "找到 (img:waypoint): areaid1_4_town (img:town) ;; 統治者之殿"
+    ],
+    [
+      "(img:quest) 达苏尼: (quest:天賦之書)",
+      "(img:quest) 歐優恩: <突破封印>",
+      "常规选项: (img:lab) 普通迷宫",
+      "(img:waypoint) 前往 areaid1_4_3_3 ;; 水晶礦脈"
+    ],
+    [
+      "进入 areaid1_4_5_1 ;; 德瑞索的幻境"
+    ],
+    [
+      "到达 areaid1_4_5_2 ;; 大競技場",
+      "(hint)__ 尽可能向 (img:1) 直行"
+    ],
+    [
+      "击杀 德瑞索，取得 (quest:慾望之眼)",
+      "(hint)__ 尽可能向 (img:7) 前进",
+      "使用 (img:portal) 返回 areaid1_4_town"
+    ],
+    [
+      "(img:waypoint) 前往 areaid1_4_3_3 ;; 水晶礦脈",
+      "进入 areaid1_4_4_1 ;; 岡姆的幻境"
+    ],
+    [
+      "进入 areaid1_4_4_3 ;; 岡姆的堡壘",
+      "(hint)__ 向 (img:1) 前进，再沿桥梁和楼梯走"
+    ],
+    [
+      "击杀 岡姆，取得 (quest:(憤怒之眼)) || 使用 (img:portal) 返回 areaid1_4_town ;; 統治者之殿",
+      "(hint)__ 若右侧凸出，向 (img:7) 前进；否则向 (img:1)"
+    ],
+    [
+      "(img:waypoint) 前往 areaid1_4_3_3 ;; 水晶礦脈",
+      "与 (img:quest) 達拉夫人交谈",
+      "进入 areaid1_4_6_1 ;; 巨獸之腹：第 1 層"
+    ],
+    [
+      "进入 areaid1_4_6_2 ;; 巨獸之腹：第 2 層",
+      "(hint)__ 尽可能向 (img:6) 前进"
+    ],
+    [
+      "击杀 派蒂 || 进入 areaid1_4_6_3 ;; 育靈之室",
+      "(hint)_ - 通常 (color:cc99ff)出口 位于 (color:cc99ff)起点 西侧",
+      "(hint)_ - 尽可能直行"
+    ],
+    [
+      "击杀 禁忌祭者德瑞、審判者馬雷葛蘿、烏姆布拉的薛朗",
+      "(img:quest) 派蒂 || 击杀 瑪拉凱 (lvl:34)",
+      "使用 (img:portal) 返回 areaid1_4_town ;; 統治者之殿"
+    ],
+    [
+      "(img:quest) 達拉夫人: <永恆夢魘>",
+      "进入 areaid1_4_7 ;; 岩岸陡坡"
+    ],
+    [
+      "向 (img:0) 前进，再沿轨道向 (img:7)",
+      "找到 (img:quest) (quest:控制桿) : areaid1_5_1 ;; 奴役監牢"
+    ]
+  ],
+  [
+    [
+      "沿 (img:5) 边缘前进，击杀 監工庫爾",
+      "(hint)_ - 寻找有绞刑架的走廊",
+      "(hint)_ - 顺时针绕行寻找 (color:cc99ff)竞技场",
+      "进入 areaid1_5_town ;; 監守高塔"
+    ],
+    [
+      "(img:quest) 拉尼: <戒指>",
+      "进入 areaid1_5_2 ;; 鎮壓地帶"
+    ],
+    [
+      "沿 (img:7) 方向寻找 (img:quest) (quest:探測棒)",
+      "沿 (img:1) 方向前往 arena:判官卡斯蒂克斯 (quest:(卡斯蒂克斯之眼))",
+      "沿 (img:0) 方向前往 areaid1_5_3 ;; 奧瑞亞大廣場"
+    ],
+    [
+      "沿 (img:1) 方向前往 (img:quest) areaid1_5_4 ;; 神聖大教堂"
+    ],
+    [
+      "到达 areaid1_5_5 (lvl:37) ;; 無罪之室",
+      "(hint)__ (color:cc99ff)起点 与 (color:cc99ff)出口 位于相邻角落"
+    ],
+    [
+      "沿 (img:0) 边缘前进，击杀 聖宗伊爾莉斯",
+      "开荒: (hint)__ (img:craft): 沿 (img:4) 边缘的走廊",
+      "(hint)__ 高经验区域，建议练到 40–42 级",
+      "向 (img:3) 前进，进入 areaid1_5_4b ;; 焚燒大教堂",
+      "开荒: (hint)__ 与 (img:quest) 班恩交谈，使他回到 (img:town)"
+    ],
+    [
+      "到达 areaid1_5_3b ;; 大廣場廢墟",
+      "(hint)__ (color:cc99ff)起点 与 (color:cc99ff)出口 位于相邻角落"
+    ],
+    [
+      "沿 (img:5) 小巷前往 (img:waypoint)",
+      "进入 areaid1_5_6 ;; 葬骨禮堂"
+    ],
+    [
+      "找到 (img:quest) (quest:純淨之印)",
+      "(hint)__ 区域呈顺时针或逆时针螺旋",
+      "使用 (color:cc99ff)控制杆 , 进入 areaid1_5_3b ;; 大廣場廢墟"
+    ],
+    [
+      "沿 (img:5) 方向前往喷泉，开启 (img:portal)",
+      "沿 (img:4) 方向前往 areaid1_5_7 ;; 聖物間"
+    ],
+    [
+      "在角落找到 3 件 (img:quest) (quest:奇塔弗的折磨)",
+      "开荒: (hint)__ 一件 (quest:奇塔弗的折磨) 附近有 (img:craft)",
+      "(img:waypoint) 前往 areaid1_5_town (img:town) ;; 監守高塔",
+      "(hint)__ 返回 (img:arena) 入口"
+    ],
+    [
+      "(img:quest) 拉尼: (color:8787fe)功能藥劑 || <珠寶> || (quest:天賦之書)",
+      "(img:quest) 范尼達: (quest:天賦之書)",
+      "进入 (img:portal) areaid1_5_3b ;; 大廣場廢墟"
+    ],
+    [
+      "沿 (img:7) 方向前往 areaid1_5_8 ;; 聖堂屋頂"
+    ],
+    [
+      "向 (img:7) 前进，击杀 貪得無厭奇塔弗",
+      "(img:quest) 莉莉: areaid2_6_town ;; 獅眼守望"
+    ]
+  ],
+  [
+    [
+      "开荒: 与 (img:quest) 莉莉交谈",
+      "小号: 在 (img:hideout) (color:fec076)藏身处 (color:ff00ff)购买寶石 || 莉莉: <貴族殞落> ;; 仅导入 PoB 后显示",
+      "进入 areaid2_6_2 ;; 暮光海灘"
+    ],
+    [
+      "开荒: 可选: (img:quest) <腰帶/項鍊>: 激活 (img:waypoint)",
+      "进入 areaid2_6_4 ;; 炙熱鹽沼"
+    ],
+    [
+      "向 (img:2) 前进，击杀 拜恥女王，取得 (quest:(征服之眼))",
+      "(hint)__ 到达区域 (color:cc99ff)边缘 ? 沿边缘走",
+      "到达 areaid2_6_5 ;; 卡魯堡壘",
+      "(hint)_ - 若 (color:cc99ff)边缘 朝向 (img:1)，则向 (img:5) 前进",
+      "(hint)_ - 否则向 (img:7) 前进"
+    ],
+    [
+      "可选: 纹身: 沿水流向 (img:7) 前进",
+      "沿 (img:1) 方向前往 (img:arena) (color:ffffff) || 击杀 圖克哈瑪",
+      "沿 (img:1) 方向前往 areaid2_6_6 ;; 破碎山脊"
+    ],
+    {
+      "condition": [
+        "league-start",
+        "yes"
+      ],
+      "lines": [
+        "激活 (img:waypoint)",
+        "可选: (img:quest) <腰帶/項鍊>: 使用 (img:waypoint) 前往 areaid2_6_2 ;; 暮光海灘",
+        "(hint)__ 在 (img:arena) areaid2_6_3 ;; 海潮孤島找到 (img:quest) (quest:手稿)",
+        "使用 (img:portal) 返回 areaid2_6_town ;; 獅眼守望"
+      ]
+    },
+    {
+      "condition": [
+        "league-start",
+        "yes"
+      ],
+      "lines": [
+        "进入 areaid2_6_1 ;; 絕望岩灘"
+      ]
+    },
+    {
+      "condition": [
+        "league-start",
+        "yes"
+      ],
+      "lines": [
+        "击杀 所有敌人",
+        "(color:cc99ff)重登: areaid2_6_town ;; 獅眼守望"
+      ]
+    },
+    {
+      "condition": [
+        "league-start",
+        "yes"
+      ],
+      "lines": [
+        "(img:quest) 莉莉: <貴族殞落>",
+        "可选: (img:quest) 畢斯特: <腰帶/項鍊>，交付 (quest:手稿)",
+        "(img:quest) 塔格拉: (quest:天賦之書) ;; 圖克哈瑪",
+        "(img:waypoint) 前往 areaid2_6_6 ;; 破碎山脊"
+      ]
+    },
+    [
+      "查看 (img:waypoint) 相对 (img:arena) 的位置",
+      "(hint)_ - 若位于上方: 先向远处 (img:1)，再向 (img:7)",
+      "(hint)_ - 若位于左侧: 先向远处 (img:5)，再向 (img:7)",
+      "进入 areaid2_6_7_1 ;; 禁靈之獄下層"
+    ],
+    [
+      "开荒: 完成 (img:lab) 试炼",
+      "到达 areaid2_6_7_2 ;; 薛朗監塔"
+    ],
+    [
+      "击杀 薛朗与布鲁特斯",
+      "进入 areaid2_6_8 ;; 監獄大門"
+    ],
+    [
+      "找到通道，击杀 堅蹄亡羊艾貝拉斯",
+      "(hint)__ 道路附近的山脊通向目标",
+      "沿道路前往 areaid2_6_9 ;; 西部密林"
+    ],
+    [
+      "沿道路前往 areaid2_6_10 ;; 河道",
+      "开荒: (hint)__ (img:craft): 位于道路火把旁的支路"
+    ],
+    [
+      "沿道路激活 (img:waypoint)",
+      "进入 areaid2_6_11 ;; 濕地",
+      "(hint)__ 沿两根石柱之间的小径前进"
+    ],
+    [
+      "沿 (img:6) 边缘前进，击杀 傀儡女王瑞斯拉薩",
+      "(hint)__ 少数情况下 (img:arena)竞技场会位于 (img:1)",
+      "(color:cc99ff)重登: areaid2_6_town ;; 獅眼守望"
+    ],
+    [
+      "(img:quest) 畢斯特: (quest:天賦之書) ;; 堅蹄亡羊艾貝拉斯",
+      "开荒: (img:quest) 塔格拉: <頭盔> || (quest:天賦之書) ;; 薛朗 || 傀儡女王瑞斯拉薩",
+      "小号: (img:quest) 塔格拉: (quest:天賦之書) || <頭盔> || (quest:天賦之書) ;; 圖克哈瑪 || 薛朗 || 傀儡女王瑞斯拉薩",
+      "(img:waypoint) 前往 areaid2_6_10 ;; 河道"
+    ],
+    [
+      "沿道路走到尽头",
+      "沿 (img:3) 方向前往 areaid2_6_12 ;; 南部森林"
+    ],
+    [
+      "向 (img:2) 前进，再沿墙向 (img:3)",
+      "进入 areaid2_6_13 ;; 怨忿之窟"
+    ],
+    [
+      "取得 (img:quest) (quest:黑旗) || 到达 areaid2_6_14 ;; 絕望烽塔"
+    ],
+    [
+      "沿 (img:1) 方向前往 (img:quest) (quest:燃料車)",
+      "开荒: (hint)__ (img:craft): 通向燃料车的楼梯",
+      "点燃 (img:quest) (quest:絕望烽塔) , 烧毁 (img:quest) (quest:黑旗)",
+      "(img:quest) 威廉: areaid2_6_15 ;; 海洋王堡礁"
+    ],
+    [
+      "尝试从 (img:waypoint) 向 (img:5) 前进:",
+      "(hint)_ - 边缘布局: 向远处 (img:3)，再沿 (img:2) 边缘前进",
+      "(hint)_ - 开放布局: 向 (img:5) 前进并沿上侧边缘走",
+      "击杀 海洋之王賽根斯，使用 (img:portal) 返回 areaid2_6_town ;; 獅眼守望"
+    ],
+    [
+      "选择众神殿神祇",
+      "(img:waypoint) 前往 areaid2_7_town (img:town) ;; 橋墩營地"
+    ]
+  ],
+  [
+    [
+      "进入 areaid2_7_1 ;; 河畔斷橋"
+    ],
+    [
+      "开荒: 可选: (img:quest) (color:8787fe)功能藥劑",
+      "(hint)_ - 沿道路向上，到达损坏的 (img:waypoint)",
+      "(hint)_ - 在附近废墟找到 (img:quest) (quest:銀色寶盒)",
+      "沿道路前往 areaid2_7_2 ;; 危機叉路"
+    ],
+    [
+      "沿道路激活 (img:waypoint)",
+      "沿 (img:3) 方向前往 areaid2_7_3 ;; 墮道遺跡"
+    ],
+    [
+      "沿道路前往 areaid2_7_4 ;; 靜謐陵墓"
+    ],
+    [
+      "开荒: 完成 (img:lab) 试炼",
+      "找到 (img:arena) 石棺和 (img:quest) (quest:馬雷葛蘿的地圖)",
+      "使用 (img:portal) 返回 areaid2_7_town ;; 橋墩營地"
+    ],
+    [
+      "开荒: 可选: (quest:銀色寶盒) ? (img:quest) 威廉: (color:8787fe)功能藥劑",
+      "使用 (img:waypoint) 前往 areaid2_7_2 ;; 危機叉路"
+    ],
+    [
+      "沿 (img:7) 方向前往 areaid2_7_5_1 ;; 罪孽之殿：第一層"
+    ],
+    [
+      "在中央房间激活 (img:waypoint)",
+      "在 (img:quest) (quest:地圖裝置) 中使用 (quest:馬雷葛蘿的地圖)",
+      "进入 areaid2_7_5_map ;; 馬雷葛蘿的書房"
+    ],
+    [
+      "沿边缘走并穿过 2 座桥",
+      "开荒: 可选: 第 1 座桥后的 (color:cc99ff)摇篮 中有 <戒指>",
+      "击杀 馬雷葛蘿，取得 (quest:黑色毒液)",
+      "使用 (img:portal) 返回 areaid2_7_5_1 ;; 罪孽之殿：第一層"
+    ],
+    [
+      "(img:quest) 斯克: (quest:黑曜之鑰)",
+      "进入 areaid2_7_5_2 ;; 罪孽之殿：第二層",
+      "(hint)__ (img:waypoint) 指向出口"
+    ],
+    [
+      "开荒: 完成 (img:lab) 试炼",
+      "(hint)__ 尽量向 (img:3) 前进，否则向 (img:6)",
+      "小号: 找到 (img:lab) 以辨别方向:",
+      "(hint)__ 尽量向 (img:3) 前进，否则向 (img:6)",
+      "打开 (img:quest) (color:cc99ff)通道 ，前往 areaid2_7_6 ;; 獸穴",
+      "(hint)__ 尝试前往 (img:lab) 远处的 (img:5)，否则前往远处 (img:1)"
+    ],
+    [
+      "到达 areaid2_7_7 ;; 旱木原野"
+    ],
+    [
+      "提前进行: (img:lab) 殘酷帝王迷宮",
+      "(hint)__ 区域等级 55 || (color:cc99ff)也可稍后进行",
+      "沿道路向 (img:5)，击杀 叢林之霸古斯特",
+      "进入 areaid2_7_8 ;; 北部密林"
+    ],
+    [
+      "先向 (img:5)，再沿边缘向 (img:7) 前进",
+      "(hint)__ 若找到 (img:arena) 驚魂樹洞入口，开启 (img:portal)",
+      "进入 areaid2_7_10 ;; 堤道"
+    ],
+    [
+      "尽量向 (img:0) / (img:6) 前进",
+      "取得 (img:quest) (quest:奇夏拉之心) , 进入 areaid2_7_11 ;; 瓦爾城市"
+    ],
+    [
+      "向 (img:7) 前进 _|| 若遇到 (color:cc99ff)悬崖 :",
+      "(hint)_ - 沿悬崖走，再向 (img:1) 绕过墙壁",
+      "(hint)_ - 否则向 (img:7) 绕过较长的拐角",
+      "使用 (img:waypoint) 前往 areaid2_7_town (img:town) ;; 橋墩營地"
+    ],
+    [
+      "(img:quest) 威廉: (quest:天賦之書) ;; 奇夏拉之心",
+      "(img:quest) 艾米爾: (quest:天賦之書) ;; 古斯特",
+      "开荒: (img:quest) 赫蓮娜: <鞋子> ;; 馬雷葛蘿",
+      "使用 (img:waypoint) / (img:portal) 前往 areaid2_7_8 ;; 北部密林"
+    ],
+    [
+      "找到并进入 areaid2_7_9 ;; 驚魂樹洞",
+      "(hint)__ 通常位于 (img:waypoint) 的 (img:5) 方向，或沿 (img:6) 边缘"
+    ],
+    [
+      "找到 (img:arena) 巢穴，击杀 葛魯斯寇",
+      "开荒: (hint)_ - 位于 (img:arena) 起点的 (img:4) 或 (img:3) 方向",
+      "开荒: (hint)_ - (img:craft) 位于另一方向",
+      "小号: (hint)__ 位于 (img:arena) 起点的 (img:4) 或 (img:3) 方向",
+      "找到 7 个 (img:quest) (quest:螢火蟲)",
+      "使用 (img:portal) 返回 areaid2_7_town ;; 橋墩營地"
+    ],
+    [
+      "(img:quest) 艾米爾: (quest:天賦之書) ;; 葛魯斯寇",
+      "常规进行: (img:lab) 殘酷帝王迷宮",
+      "使用 (img:waypoint) 前往 areaid2_7_11 ;; 瓦爾城市"
+    ],
+    [
+      "与 (img:quest) 伊娜交谈",
+      "进入 areaid2_7_12_1 ;; 腐朽寺廟：第一層"
+    ],
+    [
+      "可选: 瓦爾化的 (color:ff8111)武器 、<武器>、<護甲>",
+      "(hint)__ 大平台附近的 (color:cc99ff)红色房间",
+      "进入 areaid2_7_12_2 ;; 腐朽寺廟：第二層",
+      "(hint)_ - 第 1 层: 斜向前进",
+      "(hint)_ - 第 2 层: 按旋转后的 Z 字形前进"
+    ],
+    [
+      "找到并击杀 艾爾卡莉",
+      "(hint)_ - 第 1、2 层: 按旋转后的 Z 字形前进",
+      "(hint)_ - 第 3 层: 沿 (img:0) 边缘前进",
+      "进入 areaid2_8_1 ;; 薩恩城牆"
+    ]
+  ],
+  [
+    [
+      "可选: (color:cc99ff)走私者的祕寶 （劫盜）",
+      "(hint)__ 向 (img:0) 前进，在墙上找到 (color:cc99ff)开关",
+      "向 (img:2) 前进，再沿墙走",
+      "进入 areaid2_8_town ;; 薩恩營地"
+    ],
+    [
+      "沿 (img:6) 方向前往 areaid2_8_2_1 ;; 腐化渠道"
+    ],
+    [
+      "进入 areaid2_8_2_2 ;; 德瑞的腐化池",
+      "(hint)_ - 起始区域: 环形路线，只有 1 个出口",
+      "(hint)_ - 然后尽量向 (img:1) 前进"
+    ],
+    [
+      "找到并击杀 禁忌祭者德瑞",
+      "(hint)__ 尝试前往远处 (img:5)、远处 (img:3) 或远处 (img:1)",
+      "经过 (img:waypoint) 后，沿 (img:2) 方向前往 areaid2_8_8 ;; 啟程碼頭",
+      "开荒: (hint)__ (img:craft) 位于傳送点附近"
+    ],
+    [
+      "沿水边前进: (img:quest) (quest:永恆的十字架)",
+      "向远处 (img:4) 搜索 (img:arena) 复活地点",
+      "(hint)__ (img:quest) 卡爾麗莎 || 击杀 托爾曼",
+      "向远处 (img:2) 前往 areaid2_8_9 ;; 糧儲關口"
+    ],
+    [
+      "(color:aqua)死亡守卫 指向下一个 (color:cc99ff)区域",
+      "打开隐藏铁栅栏: (color:red)不要进入",
+      "击杀 古靈軍團（位于 (img:help) 图标附近）",
+      "(hint)__ 位于相同或下一个 (color:aqua)死亡守卫 所在的 (color:cc99ff)区域",
+      "进入 (img:arena) (color:aqua)铁栅栏 : areaid2_8_14 ;; 隱密腹地"
+    ],
+    [
+      "沿 (img:6) 墙壁前往 (color:cc99ff)三岔路口",
+      "开启 (img:portal)，继续沿墙走",
+      "进入 areaid2_8_11 ;; 日耀神廣場"
+    ],
+    [
+      "进入 areaid2_8_12_1 ;; 日耀神殿：第一層",
+      "(hint)__ 搜索远处 (img:0) 边缘，或",
+      "(hint)__ 沿水道逆流而上"
+    ],
+    [
+      "沿 (img:0) 边缘前进，激活 (img:waypoint)",
+      "(hint)__ (color:red)3.29:_将位于更远的 (img:7)",
+      "使用 (img:waypoint) 前往 areaid2_8_town (img:town) ;; 薩恩營地"
+    ],
+    [
+      "进入 (img:portal) areaid2_8_14 ;; 隱密腹地",
+      "沿第 3 条道路前往 areaid2_8_5 ;; 大浴堂"
+    ],
+    [
+      "在房间前开启 (img:portal)",
+      "开荒: 可选: (img:arena) 房间内有 2-3 个 (color:cc99ff)重鑄石",
+      "沿 (img:2) 方向前往 areaid2_8_6 ;; 月影神廣場"
+    ],
+    [
+      "向 (img:1) 前进，激活 (img:waypoint)",
+      "使用 (img:waypoint) 前往 areaid2_8_town (img:town) ;; 薩恩營地"
+    ],
+    [
+      "进入 (img:portal) areaid2_8_5 ;; 大浴堂"
+    ],
+    {
+      "condition": [
+        "league-start",
+        "yes"
+      ],
+      "lines": [
+        "可选: (img:arena) 房间内有 2-3 个 (color:cc99ff)重鑄石",
+        "完成 (img:lab) 试炼 || 进入 areaid2_8_4 ;; 空中花園",
+        "(hint)_ - 检查区域的 (img:6) / (img:7) / (img:0) 角落",
+        "(hint)_ - 注意: 你使用的 (img:arena) 出口位于 (img:2) 角落"
+      ]
+    },
+    {
+      "condition": [
+        "league-start",
+        "no"
+      ],
+      "lines": [
+        "找到并进入 areaid2_8_4 ;; 空中花園",
+        "(hint)_ - 检查区域的 (img:6) / (img:7) / (img:0) 角落",
+        "(hint)_ - 注意: 你使用的 (img:arena) 出口位于 (img:2) 角落"
+      ]
+    },
+    [
+      "找到 (img:arena) 竞技场，击杀 恐懼的血兆伊果",
+      "(color:cc99ff)重登 : areaid2_8_town ;; 薩恩營地"
+    ],
+    [
+      "(img:quest) 馬拉莫: (quest:天賦之書) ;; 古靈軍團",
+      "(img:quest) 賀根: <戒指> || (quest:天賦之書) ;; 禁忌祭者德瑞、恐懼的血兆伊果",
+      "(img:quest) 卡爾麗莎: (quest:天賦之書) ;; 托爾曼",
+      "使用 (img:waypoint) 前往 areaid2_8_12_1 ;; 日耀神殿：第一層"
+    ],
+    [
+      "沿 (img:7) 方向前往 areaid2_8_12_2 ;; 日耀神殿：第 2 層"
+    ],
+    [
+      "击杀 日耀神諭諸神黎明，取得 (quest:日耀之石)",
+      "开荒: (hint)__ 沿上方边缘前往 arena:竞技场 (img:craft)",
+      "小号: (hint)__ 沿上方边缘前往竞技场",
+      "使用 (img:portal) 返回 areaid2_8_town ;; 薩恩營地"
+    ],
+    [
+      "使用 (img:waypoint) 前往 areaid2_8_6 ;; 月影神廣場",
+      "沿 (img:7) 方向前往 areaid2_8_7_1_ ;; 月影神殿：第一層"
+    ],
+    [
+      "进入 areaid2_8_7_2 ;; 月影神殿：第 2 層",
+      "(hint)_ - 起始 (color:cc99ff)走廊 指向 (img:7) 或 (img:1)",
+      "(hint)_ - 沿地毯和该方向前进"
+    ],
+    [
+      "击杀 月影神諭諸神黃昏，取得 (quest:月影之石)",
+      "(hint)_ - 沿 (color:cc99ff)向上 3 段楼梯 ，经过单个花盆",
+      "开荒: (hint)_ - (color:cc99ff)两扇大型门 通往 arena:竞技场 (img:craft)",
+      "小号: (hint)_ - (color:cc99ff)两扇大型门 通往竞技场",
+      "使用 (img:portal) 返回 areaid2_8_town ;; 薩恩營地"
+    ],
+    [
+      "使用 (img:waypoint) 前往 areaid2_8_6 ;; 月影神廣場",
+      "沿 (img:3) 方向前往 areaid2_8_13 ;; 海港大橋"
+    ],
+    [
+      "沿 (img:1) 方向前往 (img:arena) 神殿 (lvl:54+)",
+      "击杀 永恆白駒日耀神與永恆嬋娟月影神",
+      "进入 areaid2_9_1 ;; 滲血水道"
+    ]
+  ],
+  [
+    [
+      "刷到 58-62 级",
+      "进入 areaid2_9_town ;; 統治者之殿",
+      "进入 areaid2_9_2 ;; 下沉地區"
+    ],
+    [
+      "到达 areaid2_9_3 ;; 瓦斯提里荒漠",
+      "(hint)__ 第 1 段向 (img:1) 前进 || 其余路线为线性"
+    ],
+    [
+      "可选: <珠寶>: 向 (img:1) 前进，选择一座雕像",
+      "沿 (img:2) 方向前进，激活 (img:waypoint) || 找到 (img:quest) (quest:寶箱)",
+      "(hint)__ 通常位于 (img:waypoint) 附近或远处 (img:5)",
+      "沿 (img:0) 方向前往 areaid2_9_5 ;; 山麓"
+    ],
+    [
+      "向 (img:1) 前进，激活 (img:waypoint)",
+      "进入 areaid2_9_6 ;; 沸騰湖泊"
+    ],
+    [
+      "可选: 2 个 (color:cc99ff)掘獄化石 : 向 (img:7) 前进",
+      "向 (img:1) 前进，击杀 草莽巨蜥，取得 (quest:蜥毒)",
+      "(color:cc99ff)重登 : areaid2_9_town ;; 統治者之殿"
+    ],
+    [
+      "(img:quest) 佩塔盧斯和芙安珈: <武器/副手>",
+      "与 (img:quest) 罪交谈",
+      "(img:quest) 佩塔盧斯和芙安珈: (quest:瓶風暴)",
+      "使用 (img:waypoint) 前往 areaid2_9_3 ;; 瓦斯提里荒漠"
+    ],
+    [
+      "沿 (img:1) 方向前往 areaid2_9_4 ;; 幻景綠洲"
+    ],
+    [
+      "找到 (img:arena) 沙坑，击杀 沙瀑女王夏卡莉",
+      "(hint)__ 沿 (img:2) 边缘搜索",
+      "(color:cc99ff)重登 : areaid2_9_town ;; 統治者之殿"
+    ],
+    [
+      "(img:quest) 伊羅莎: (quest:天賦之書)",
+      "使用 (img:waypoint) 前往 areaid2_9_5 ;; 山麓"
+    ],
+    [
+      "可选: (img:quest) <天賦重置點>",
+      "(hint)__ 击杀 礫石巨獸 (color:lime)(命運之曆)",
+      "沿 (img:7) 方向前往 areaid2_9_7 ;; 隧道遺跡"
+    ],
+    [
+      "开荒: 可选: 随机 (color:cc99ff)變異寶石 :",
+      "(hint)__ 试炼中 (img:0) 墙上的开关",
+      "开荒: 完成 (img:lab) 试炼",
+      "(hint)__ 位于带有 (img:help) 图标的支路",
+      "进入 areaid2_9_8 ;; 廢棄挖石場"
+    ],
+    [
+      "沿 (img:7) 方向前往 (img:waypoint) _|| 沿 (img:1) 方向前往 (img:arena) 出口",
+      "若找到 (color:cc99ff)神殿 : (img:in-out2) (color:ff8000)颶風女王卡洛翰 (color:lime)(絲克瑪之羽)",
+      "(hint)__ 然后沿边缘沿 (img:6) 方向前往 (img:arena) 破損煉油廠",
+      "否则进入 areaid2_9_9 ;; 破損煉油廠"
+    ],
+    [
+      "先向 (img:7)，再沿 (img:1) 方向前往 (img:quest) 图标",
+      "开荒: (hint)__ (img:craft) 位于轨道尽头的铁栅栏处",
+      "击杀 艾杜斯將軍，取得 (img:quest) (quest:查爾森之粉)",
+      "(color:cc99ff)重登 : areaid2_9_town ;; 統治者之殿"
+    ],
+    [
+      "(quest:絲克瑪之羽) ? (img:quest) 伊羅莎: (quest:天賦之書)",
+      "可选: (quest:命運之曆) ? (img:quest) 佩塔盧斯和芙安珈: <天賦重置點>",
+      "使用 (img:waypoint) 前往 areaid2_9_8 ;; 廢棄挖石場"
+    ],
+    [
+      "与 (img:quest) 罪交谈",
+      "若尚未找到 (quest:絲克瑪之羽) :",
+      "(hint)_ - 向 (img:6) / (img:5) 前往 (color:cc99ff)神殿 ，击杀 arena:颶風女王卡洛翰",
+      "(hint)_ - (color:cc99ff)重登 : (img:quest) 伊羅莎 || 使用 (img:waypoint) 前往 areaid2_9_8 ;; 廢棄挖石場",
+      "进入 areaid2_9_10_1 ;; 獸穴之腹"
+    ],
+    [
+      "向 (img:4) 前进，检查东侧是否堵塞:",
+      "(hint)_ - 若堵塞: 先向 (img:6)，再向 (img:1)",
+      "(hint)_ - 否则尽量向 (img:6) 前进",
+      "进入 areaid2_9_10_2 ;; 腐敗之核"
+    ],
+    [
+      "走第 2 条路，沿 (img:0) 方向前往 (img:arena) 核心",
+      "(img:quest) 罪 || 清理 (color:cc99ff)3 个子区域",
+      "(img:quest) 罪 || 击杀 墮道三巨頭",
+      "(img:quest) 莉莉: areaid2_10_town ;; 奧瑞亞港口"
+    ]
+  ],
+  [
+    [
+      "进入 areaid2_10_1 ;; 聖堂屋頂"
+    ],
+    [
+      "向 (img:0) 前进，击杀 病疫死翼",
+      "沿 (img:3) 方向前往 areaid2_10_2 ;; 殘摧大廣場"
+    ],
+    [
+      "沿 (img:3) 方向前往喷泉，开启 (img:portal)",
+      "向 (img:2) 前进，沿小巷走，激活 (img:waypoint)",
+      "沿 (img:3) 方向前往 areaid2_10_3 ;; 焚燒大教堂"
+    ],
+    [
+      "到达 areaid2_10_4 ;; 褻瀆之室",
+      "(hint)__ (color:cc99ff)起点 与 (color:cc99ff)出口 位于相邻的两个角落"
+    ],
+    [
+      "沿 (img:0) 边缘走，击杀 復仇者伊爾莉斯",
+      "开荒: (hint)__ (img:craft): 沿 (img:4) 边缘的走廊",
+      "向 (img:3) 前进，使用 (img:waypoint) 前往 areaid2_10_town (img:town) ;; 奧瑞亞港口"
+    ],
+    [
+      "与 (img:quest) 班恩交谈",
+      "进入 (img:portal) areaid2_10_2 ;; 殘摧大廣場"
+    ],
+    [
+      "沿 (img:5) 方向前往 areaid2_10_7 ;; 鎮壓地帶"
+    ],
+    [
+      "向远处的 (img:6) 前进，击杀 范尼達",
+      "使用 (img:portal) 前往 areaid2_10_town ;; 奧瑞亞港口"
+    ],
+    [
+      "(img:quest) 拉尼: (color:8787fe)药剂 || <護甲> || (quest:天賦之書) ;; 病疫死翼 || 復仇者伊爾莉斯 || 范尼達",
+      "小号: 完成 (img:lab) 無情帝王迷宮",
+      "使用 (img:waypoint) 前往 areaid2_10_2 ;; 殘摧大廣場"
+    ],
+    {
+      "condition": [
+        "league-start",
+        "yes"
+      ],
+      "lines": [
+        "进入 areaid2_10_9 ;; 葬骨禮堂"
+      ]
+    },
+    {
+      "condition": [
+        "league-start",
+        "yes"
+      ],
+      "lines": [
+        "可选: (color:cc99ff)1000 万寶石经验（費斯特之鏡）:",
+        "(hint)__ 试炼中 (img:0) 墙上的开关",
+        "沿边缘走，完成 (img:lab) 试炼",
+        "(hint)__ (img:craft) 与 (img:lab) 位于 (img:quest) (quest:催情劑) 附近（<2点天賦重置點>）",
+        "(color:cc99ff)重登 : areaid2_10_town ;; 奧瑞亞港口"
+      ]
+    },
+    {
+      "condition": [
+        "league-start",
+        "yes"
+      ],
+      "lines": [
+        "(quest:催情劑) ? (img:quest) 威廉: <天賦重置點>",
+        "完成 (img:lab) 無情帝王迷宮",
+        "使用 (img:waypoint) 前往 areaid2_10_2 ;; 殘摧大廣場"
+      ]
+    },
+    [
+      "与 (img:quest) 善交谈",
+      "进入 areaid2_10_5 ;; 陰屍河道"
+    ],
+    [
+      "沿区域向 (img:7) 前进",
+      "进入 areaid2_10_6 ;; 破沿血道"
+    ],
+    [
+      "向 (img:7) 前进 || 与 (img:quest) 罪交谈 || 击杀 貪得無厭奇塔弗",
+      "与 (img:quest) 罪交谈 || 进入 areaid2_10_town ;; 奧瑞亞港口"
+    ],
+    [
+      "(img:quest) 拉尼: (quest:天賦之書)",
+      "(img:quest) 莉莉: areaid2_11_endgame_town ;; 卡魯海岸"
+    ],
+    [
+      "开荒: 解锁 (img:craft) 工艺配方 || (color:cc99ff)重登 : 与 (img:quest) 指揮官基拉克交谈",
+      "<在聊天框中输入_\"/passives\">",
+      "<章节追踪指南到此结束>"
+    ]
+  ]
+]

@@ -1,0 +1,20 @@
+{
+  "zh-CN": {
+    "client.txt::key=log_betrayal::occ=2": "爱斯林·拉佛瑞，沉默屠夫:",
+    "client.txt::key=log_betrayal::occ=4": "艾尔雷恩，光之制裁者:",
+    "client.txt::key=log_betrayal::occ=6": "古夫·“小个子”·格伦:",
+    "client.txt::key=log_betrayal::occ=10": "杨纳斯·普兰德斯:",
+    "client.txt::key=log_betrayal::occ=12": "克雷尔·戈亚，石之子:",
+    "client.txt::key=log_betrayal::occ=14": "莱克·马洛尼，午夜修补匠:",
+    "client.txt::key=log_betrayal::occ=15": "麟玉树:"
+  },
+  "zh-TW": {
+    "client.txt::key=log_betrayal::occ=2": "愛斯林·拉佛瑞，沉默屠夫:",
+    "client.txt::key=log_betrayal::occ=4": "艾爾雷恩，光之制裁者:",
+    "client.txt::key=log_betrayal::occ=6": "哥夫·“小个子”·格伦:",
+    "client.txt::key=log_betrayal::occ=10": "傑納斯·普兰德斯:",
+    "client.txt::key=log_betrayal::occ=12": "庫歐·戈亚，石之子:",
+    "client.txt::key=log_betrayal::occ=14": "萊可·马洛尼，午夜修补匠:",
+    "client.txt::key=log_betrayal::occ=15": "琳:"
+  }
+}

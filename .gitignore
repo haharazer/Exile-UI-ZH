@@ -1,0 +1,21 @@
+# This repository tracks the localization overlay, not the downloaded
+# upstream Exile-UI application.
+/*
+!/.gitignore
+!/localization/
+!/localization/**
+!/data/
+/data/*
+!/data/zh-CN/
+!/data/zh-CN/**
+!/data/zh-TW/
+!/data/zh-TW/**
+
+# Partial client files are useful for development previews but must not be
+# committed or published until verified against the real game clients.
+/localization/packs/*/client.txt
+
+# Local interpreter caches.
+**/__pycache__/
+**/*.pyc
+

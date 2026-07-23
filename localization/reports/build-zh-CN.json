@@ -1,0 +1,33 @@
+{
+  "UI.txt": {
+    "translated": 886,
+    "total": 886,
+    "built": true
+  },
+  "[leveltracker] default guide 2.json": {
+    "translated": 0,
+    "total": 476,
+    "built": false
+  },
+  "[leveltracker] default guide.json": {
+    "translated": 628,
+    "total": 628,
+    "built": true
+  },
+  "client.txt": {
+    "translated": 48,
+    "total": 322,
+    "built": true
+  },
+  "help tooltips.json": {
+    "translated": 148,
+    "total": 1080,
+    "built": true
+  },
+  "[leveltracker] areas.json": {
+    "translated": 167,
+    "total": 167,
+    "built": true,
+    "unresolved": []
+  }
+}

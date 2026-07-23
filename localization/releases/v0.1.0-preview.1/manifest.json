@@ -1,0 +1,61 @@
+{
+  "version": "v0.1.0-preview.1",
+  "release_date": "2026-07-23",
+  "title": "Exile UI 中文本地化首个可用预览版",
+  "locales": [
+    "zh-CN",
+    "zh-TW"
+  ],
+  "included_files": [
+    "UI.txt",
+    "help tooltips.json",
+    "[leveltracker] default guide.json",
+    "[leveltracker] areas.json"
+  ],
+  "excluded_incomplete_files": [
+    "client.txt",
+    "[leveltracker] default guide 2.json"
+  ],
+  "upstream_manifest_sha256": "d76e23c92211f7bcdb9319936a18c75e513bd61371adfdb1ec96d2109c6d1216",
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "ok": true
+  },
+  "archives": {
+    "Exile-UI-zh-CN-v0.1.0-preview.1.zip": {
+      "sha256": "8bcafe80667326c358d30264093ce89428dbd033ce219cd3dfae9d35595d9f85",
+      "size": 54668,
+      "members": {
+        "zh-CN/UI.txt": "c990a705b6c4b6355846bca9c7722dbb1c3b9f35fb0922e90f9e9a1ced7692d6",
+        "zh-CN/help tooltips.json": "80a860c8ec8d6f13296bf1aa763ee9bdc4ccba436ea104f91d18070a3a4ebc88",
+        "zh-CN/[leveltracker] default guide.json": "91bb53a744256f18f9c2926beb7ecba3fecd6a860a2fdcf03107df61597b7257",
+        "zh-CN/[leveltracker] areas.json": "8af864d1752bad3dee4c4b600bd7ca562de2d4cbab6d4674794361f78e7b89c0"
+      }
+    },
+    "Exile-UI-zh-TW-v0.1.0-preview.1.zip": {
+      "sha256": "a260780d3d2f59ce265b059c64a156e891fc78c54fdb06ddf1382e00589d4ad6",
+      "size": 54856,
+      "members": {
+        "zh-TW/UI.txt": "2842dfcde54408ebae203ab7eab837c029e727987f9fb22b6421c736c37a3df4",
+        "zh-TW/help tooltips.json": "53d581bb07adc79900daefd78002c559d9c7004bf22784eb43d2070decff200d",
+        "zh-TW/[leveltracker] default guide.json": "493d61207859989b88cf8ba78bdf8006ef51979f6b9a471cabe083384d43db68",
+        "zh-TW/[leveltracker] areas.json": "923f047326a073658a7183b04d367a0939f64fbe2c182e0021624413b45f6d08"
+      }
+    },
+    "Exile-UI-zh-CN_zh-TW-v0.1.0-preview.1.zip": {
+      "sha256": "7e6964cad6782015bafc29996ecce002d7ce77323b1f3e8af2539f220b0e534f",
+      "size": 109502,
+      "members": {
+        "zh-CN/UI.txt": "c990a705b6c4b6355846bca9c7722dbb1c3b9f35fb0922e90f9e9a1ced7692d6",
+        "zh-CN/help tooltips.json": "80a860c8ec8d6f13296bf1aa763ee9bdc4ccba436ea104f91d18070a3a4ebc88",
+        "zh-CN/[leveltracker] default guide.json": "91bb53a744256f18f9c2926beb7ecba3fecd6a860a2fdcf03107df61597b7257",
+        "zh-CN/[leveltracker] areas.json": "8af864d1752bad3dee4c4b600bd7ca562de2d4cbab6d4674794361f78e7b89c0",
+        "zh-TW/UI.txt": "2842dfcde54408ebae203ab7eab837c029e727987f9fb22b6421c736c37a3df4",
+        "zh-TW/help tooltips.json": "53d581bb07adc79900daefd78002c559d9c7004bf22784eb43d2070decff200d",
+        "zh-TW/[leveltracker] default guide.json": "493d61207859989b88cf8ba78bdf8006ef51979f6b9a471cabe083384d43db68",
+        "zh-TW/[leveltracker] areas.json": "923f047326a073658a7183b04d367a0939f64fbe2c182e0021624413b45f6d08"
+      }
+    }
+  }
+}

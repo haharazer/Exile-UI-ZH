@@ -1,0 +1,86 @@
+{
+  "[leveltracker] areas 2.json": {
+    "sha256": "c40878eca8c2b2de89bea6dd5b82427c9de6b0bee9cf3a4ef5ab092bd6e5d532",
+    "size": 9130
+  },
+  "[leveltracker] areas.json": {
+    "sha256": "bcac218b0858c53e713cea30327400c86db8bc5ef4134205c9dfe69e06b79b27",
+    "size": 15492
+  },
+  "[leveltracker] default guide 2.json": {
+    "sha256": "1137491519c5286d39d8ab410c9e15ec9225212915e5d5c412fc9075cfc40a48",
+    "size": 34216
+  },
+  "[leveltracker] default guide.json": {
+    "sha256": "dfbd5045e3ab15bde291068edb61bf456482867f8adb577b6c4436e696084c88",
+    "size": 43332
+  },
+  "[leveltracker] gems 2.json": {
+    "sha256": "64828812d959eae4e9a4c24b79b0c49d48bc60c5143aa6235b606df8c928953f",
+    "size": 26338
+  },
+  "[leveltracker] gems.json": {
+    "sha256": "0e991aa43af2755143a1c6ef5947f978864b46a8cad1db5f1a50af2aa12c51cc",
+    "size": 148333
+  },
+  "[sanctum] relics 2.json": {
+    "sha256": "6c99aaa13689942a630670d0775434709d0c5154dd75304669c454b79babd16b",
+    "size": 2850
+  },
+  "[sanctum] relics.json": {
+    "sha256": "f6375eb677efa153a05c380e78ec26b36495fb4c9635f7c9ec1dc72a2d3a954e",
+    "size": 2854
+  },
+  "anoints 2.json": {
+    "sha256": "2c60a3e57be702d69bcac9afeadb87797d470b8ba7411598847d4d344c937707",
+    "size": 149766
+  },
+  "anoints.json": {
+    "sha256": "67c27da5b71a30be8487af2012f3cee6978c085250b80ccb155e8b2cfa483491",
+    "size": 110250
+  },
+  "Betrayal.json": {
+    "sha256": "2f368326c941d4acb42d81455b9a41aa852d6d63b4e5598b2c022f5052900bad",
+    "size": 7488
+  },
+  "client.txt": {
+    "sha256": "7f146b119fb5872eab5e7c064ffb0160ef77b3b5203031ccc6eea9f1903b2e7c",
+    "size": 26886
+  },
+  "essences.json": {
+    "sha256": "9bc94a79376a9a5d5af100cee100dbe79a0c81e6f10be9c0f7a64b5f2afb9149",
+    "size": 61579
+  },
+  "help tooltips.json": {
+    "sha256": "e1ead81c5c4e199a3b458559ba9dac3231188b240cbd89642d88ded2b63b1ee9",
+    "size": 106252
+  },
+  "map-info 2.txt": {
+    "sha256": "3c651319a21ed7ed659ef30e40125e6cd63f6baf31cc64d892537eee108d6b68",
+    "size": 8308
+  },
+  "map-info.txt": {
+    "sha256": "15293c6ad4158a5b457a1e871a84e9169a4b1772149715492c2eecc6f4edd782",
+    "size": 23704
+  },
+  "maps 2.json": {
+    "sha256": "8ecd73ea4afa0a27ecb2497413a28c5a70c29c7ba2e58f32d34acd43f99e6c8e",
+    "size": 11646
+  },
+  "mercenaries.json": {
+    "sha256": "40063e867729b97694e9d72d11d3c7d1d6ae5c9f804cea28cf8e91e086e919e2",
+    "size": 2427
+  },
+  "timeless jewels.json": {
+    "sha256": "76caf0bd87794ba023d560a56727ffa893789f43af142563b801f5dbf3503aa2",
+    "size": 48888
+  },
+  "TLDR-tooltips.json": {
+    "sha256": "a2bef3697fdf81cc3a3fe01170021fe555cb1550c4682f55e7fdb496d8a4464c",
+    "size": 33614
+  },
+  "UI.txt": {
+    "sha256": "d59ea98cf0d88ad9940d1720eac2260b9b747bee274cb15fe95098f9c7a9e24a",
+    "size": 59120
+  }
+}

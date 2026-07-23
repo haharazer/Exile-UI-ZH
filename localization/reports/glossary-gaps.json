@@ -1,0 +1,6817 @@
+[
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "absolution"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "added chaos damage support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "added cold damage support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "added fire damage support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "added lightning damage support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "additional accuracy support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "advanced traps support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "alchemist's mark"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "ambush"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "ancestral call support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "ancestral cry"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "anger"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "animate guardian"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "animate weapon"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "arc"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "arcane cloak"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "arcane surge support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "arcanist brand"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "archmage support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "arctic armour"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "armageddon brand"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "arrogance support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "arrow nova support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "artillery ballista"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "assassin's mark"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "autoexertion"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "automation"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "ball lightning"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "ballista totem support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "bane"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "barrage"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "barrage support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "battlemage's cry"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "bear trap"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "behead support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "berserk"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "blade blast"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "blade flurry"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "blade trap"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "blade vortex"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "bladefall"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "bladestorm"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "blasphemy support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "blast rain"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "blastchain mine support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "blazing salvo"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "blessed call support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "blind support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "blink arrow"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "block chance reduction support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "blood and sand"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "blood rage"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "bloodlust support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "bloodthirst support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "bodyswap"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "bone offering"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "bonechill support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "boneshatter"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "brand recall"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "brutality support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "burning arrow"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "burning damage support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "cast on critical strike support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "cast on death support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "cast on melee kill support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "cast when damage taken support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "cast when stunned support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "cast while channelling support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "caustic arrow"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "chain hook"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "chain support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "chance to bleed support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "chance to flee support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "chance to poison support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "charged dash"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "charged mines support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "charged traps support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "clarity"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "cleave"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "close combat support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "cluster traps support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "cobra lash"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "cold penetration support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "cold snap"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "cold to fire support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "combustion support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "concentrated effect support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "conductivity"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "conflagration"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "consecrated path"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "contagion"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "controlled blaze support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "controlled destruction support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "conversion trap"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "convocation"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "corrupting cry support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "corrupting fever"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "crackling lance"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "creeping frost"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "cremation"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "critical strike affliction support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "cruelty support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "crushing fist"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "culling strike support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "cursed ground support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "cyclone"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "damage on full life support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "dark pact"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "dash"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "deadly ailments support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "decay support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "decoy totem"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "defiance banner"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "desecrate"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "despair"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "destructive link"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "determination"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "detonate dead"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "detonate mines"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "devour support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "devouring totem"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "discharge"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "discipline"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "divine blast"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "divine blessing support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "divine ire"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "divine retribution"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "dominating blow"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "double strike"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "dread banner"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "dual strike"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "earthquake"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "earthshatter"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "efficacy support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "elemental army support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "elemental damage with attacks support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "elemental focus support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "elemental hit"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "elemental penetration support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "elemental proliferation support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "elemental weakness"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "empower support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "endurance charge on melee stun support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "enduring cry"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "energy blade"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "energy leech support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "enfeeble"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "enhance support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "enlighten support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "ensnaring arrow"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "essence drain"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "eternal blessing support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "ethereal knives"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "eviscerate"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "excommunicate support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "exemplar support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "expert retaliation support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "explosive arrow"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "explosive concoction"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "explosive trap"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "exsanguinate"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "eye of winter"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "faster attacks support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "faster casting support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "faster projectiles support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "feeding frenzy support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "fire penetration support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "fire trap"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "fireball"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "firestorm"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "fist of war support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "flame dash"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "flame link"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "flame surge"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "flame wall"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "flameblast"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "flamethrower trap"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "flamewood support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "flammability"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "flesh and stone"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "flesh offering"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "flicker strike"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "focused ballista support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "focused channelling support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "forbidden rite"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "fork support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "fortify support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "freezing pulse"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "frenzy"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "fresh meat support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "frigid bond support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "frost blades"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "frost bomb"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "frost shield"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "frost wall"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "frostbite"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "frostblink"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "frostbolt"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "frozen legion"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "galvanic arrow"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "galvanic field"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "general's cry"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "generosity support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "glacial cascade"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "glacial hammer"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "glacial shield swipe"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "grace"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "greater multiple projectiles support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "greater volley support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "ground slam"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "guardian's blessing support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "hallow support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "haste"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "hatred"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "heavy strike"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "herald of agony"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "herald of ash"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "herald of ice"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "herald of purity"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "herald of thunder"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "hex bloom support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "hexblast"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "hextouch support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "high-impact mine support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "holy flame totem"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "holy hammers"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "holy strike"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "holy sweep"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "hydrosphere"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "hypothermia support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "ice bite support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "ice crash"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "ice nova"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "ice shot"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "ice spear"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "ice trap"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "icicle mine"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "ignite proliferation support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "immolate support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "immortal call"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "impale support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "impending doom support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "incinerate"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "increased area of effect support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "increased critical damage support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "increased critical strikes support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "infernal blow"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "infernal cry"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "infernal legion support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "infused channelling support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "innervate support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "inspiration support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "intensify support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "intimidating cry"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "intuitive link"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "iron grip support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "iron will support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "item rarity support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "kinetic blast"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "kinetic bolt"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "kinetic fusillade"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "kinetic instability support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "kinetic rain"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "knockback support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "lacerate"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "lancing steel"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "leap slam"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "less duration support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "life gain on hit support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "life leech support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "lifetap support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "lightning arrow"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "lightning conduit"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "lightning penetration support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "lightning spire trap"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "lightning strike"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "lightning tendrils"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "lightning trap"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "lightning warp"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "living lightning support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "locus mine support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "maim support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "malevolence"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "mana leech support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "manabond"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "manaforged arrows support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "mark on hit support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "meat shield support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "melee physical damage support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "melee splash support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "minefield support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "minion damage support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "minion life support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "minion speed support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "mirage archer support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "mirror arrow"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "molten shell"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "molten strike"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "momentum support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "more duration support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "multiple projectiles support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "multiple totems support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "multiple traps support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "multistrike support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "nightblade support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "orb of storms"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "overcharge support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "overexertion support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "penance brand"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "perforate"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "pestilent strike"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "petrified blood"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "phase run"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "physical to lightning support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "pierce support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "pinpoint support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "plague bearer"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "poacher's mark"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "point blank support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "poisonous concoction"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "portal"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "power charge on critical support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "power siphon"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "precision"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "predator support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "pride"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "prismatic burst support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "protective link"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "pulverise support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "puncture"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "punishment"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "purifying flame"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "purity of elements"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "purity of fire"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "purity of ice"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "purity of lightning"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "pyroclast mine"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "quickstep"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "rage support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "rage vortex"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "rain of arrows"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "raise spectre"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "raise zombie"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "rallying cry"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "reap"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "reave"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "rejuvenation totem"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "rending steel"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "returning projectiles support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "righteous fire"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "rolling magma"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "rupture support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "ruthless support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "sacred wisps support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "sacrifice support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "sadism support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "scorching ray"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "scourge arrow"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "searing bond"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "second wind support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "seismic cry"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "seismic trap"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "shattering steel"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "shield charge"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "shield crush"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "shield of light"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "shock nova"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "shockwave support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "shockwave totem"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "shrapnel ballista"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "siege ballista"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "sigil of power"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "siphoning trap"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "slower projectiles support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "smite"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "smoke mine"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "snipe"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "sniper's mark"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "somatic shell"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "soul link"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "soulrend"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "spark"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "spectral helix"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "spectral shield throw"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "spectral throw"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "spell cascade support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "spell echo support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "spell totem support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "spellblade support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "spellslinger"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "spirit offering"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "split arrow"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "splitting steel"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "static strike"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "steelskin"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "storm brand"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "storm burst"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "storm call"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "storm rain"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "stormbind"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "stormblast mine"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "stun support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "summon carrion golem"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "summon chaos golem"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "summon flame golem"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "summon holy relic"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "summon ice golem"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "summon lightning golem"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "summon phantasm support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "summon raging spirit"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "summon reaper"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "summon skeletons"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "summon skitterbots"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "summon stone golem"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "sunder"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "swift affliction support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "swift assembly support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "swiftbrand support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "swordstorm"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "tectonic slam"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "tempest shield"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "temporal chains"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "temporal rift"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "thunderstorm"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "tornado"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "tornado shot"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "toxic rain"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "trap and mine damage support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "trap support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "trauma support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "trinity support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "unbound ailments support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "unearth"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "unleash support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "urgent orders support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "vampiric link"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "vengeful cry"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "venom gyre"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "vicious projectiles support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "vigilant strike"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "vile toxins support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "viper strike"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "vitality"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "void manipulation support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "void sphere"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "volatile dead"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "volatility support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "volcanic fissure"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "volley support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "voltaxic burst"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "vortex"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "vulnerability"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "wall of force"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "war banner"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "warlord's mark"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "wave of conviction"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "whirling blades"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "wild strike"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "windburst support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "winter orb"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "wintertide brand"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "wither"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "withering step"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "withering touch support"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "wrath"
+  },
+  {
+    "game": "poe1",
+    "category": "gem",
+    "name_en": "zealotry"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "acidic concoction"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "ancestral cry"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "ancestral spirits"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "ancestral warrior totem"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "apocalypse"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "arc"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "arctic howl"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "armour breaker"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "armour piercing rounds"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "artillery ballista"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "ball lightning"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "barrage"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "bleeding concoction"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "blood hunt"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "bloodhound's mark"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "bone blast"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "bone cage"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "bone offering"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "boneshatter"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "bonestorm"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "bow shot"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "bursting fen toad"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "chaos bolt"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "charged staff"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "cluster grenade"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "comet"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "compose requiem"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "conductivity"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "consecrate"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "contagion"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "cross slash"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "crossbow shot"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "cull the weak"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "dark effigy"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "decompose"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "demon form"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "despair"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "detonate dead"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "detonate minion"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "detonating arrow"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "devour"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "disengage"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "earthquake"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "earthshatter"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "electrocuting arrow"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "elemental expression"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "elemental storm"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "elemental sundering"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "elemental surge"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "elemental weakness"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "ember fusillade"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "emergency reload"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "encase in jade"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "enfeeble"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "entangle"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "escape shot"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "essence drain"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "explosive concoction"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "explosive grenade"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "explosive shot"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "explosive spear"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "exsanguinate"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "eye of winter"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "falling thunder"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "fangs of frost"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "feast of flesh"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "ferocious roar"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "fireball"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "firebolt"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "firestorm"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "flame breath"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "flame wall"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "flameblast"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "flammability"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "flash grenade"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "flicker strike"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "forge hammer"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "fortifying cry"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "fragmentation rounds"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "freezing mark"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "freezing salvo"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "freezing shards"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "frost bomb"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "frost darts"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "frost wall"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "frostbolt"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "frozen locus"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "fulminating concoction"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "furious slam"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "fury of the mountain"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "galvanic field"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "galvanic shards"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "gas arrow"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "gas grenade"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "gathering storm"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "gemini surge"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "glacial bolt"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "glacial cascade"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "glacial lance"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "hailstorm rounds"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "hammer of the gods"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "hand of chayula"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "hexblast"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "high velocity rounds"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "his foul emergence"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "his scattering calamity"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "his vile intrusion"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "his winnowing flame"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "hypothermia"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "ice fragments"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "ice nova"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "ice shards"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "ice shot"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "ice strike"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "ice-tipped arrows"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "icestorm"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "incendiary shot"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "incinerate"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "inevitable agony"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "infernal cry"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "killing palm"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "leap slam"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "lightning arrow"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "lightning bolt"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "lightning conduit"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "lightning rod"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "lightning spear"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "lightning warp"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "living bomb"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "lunar assault"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "lunar blessing"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "mace strike"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "magnetic salvo"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "mana drain"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "mana tempest"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "mantra of destruction"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "maul"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "meditate"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "molten blast"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "molten crash"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "moment of vulnerability"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "mortar cannon"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "oil barrage"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "oil grenade"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "orb of storms"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "pain offering"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "parry"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "perfect strike"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "permafrost bolts"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "phantasmal arrow"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "pinnacle of power"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "plasma blast"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "poisonburst arrow"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "pounce"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "power siphon"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "primal strikes"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "profane ritual"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "quarterstaff strike"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "rain of arrows"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "raise shield"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "raise zombie"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "rake"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "rampage"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "rapid assault"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "rapid shot"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "reap"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "rend"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "resonating shield"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "ritual sacrifice"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "rolling magma"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "rolling slam"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "seismic cry"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "shattering concoction"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "shattering palm"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "shattering spite"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "shield charge"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "shield wall"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "shockburst rounds"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "shockchain arrow"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "shockwave totem"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "shred"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "siege ballista"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "siege cascade"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "sigil of power"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "siphoning strike"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "snap"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "snipe"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "sniper's mark"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "solar orb"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "soul offering"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "soulrend"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "spark"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "spear of solaris"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "spear stab"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "spear throw"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "spearfield"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "spell totem"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "spiral volley"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "staggering palm"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "stampede"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "storm lance"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "storm wave"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "stormblast bolts"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "stormcaller arrow"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "sunder"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "supercharged slam"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "tame beast"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "temper weapon"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "tempest bell"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "tempest flurry"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "temporal chains"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "thrashing vines"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "thunderous leap"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "thunderstorm"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "time freeze"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "time snap"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "tornado"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "tornado shot"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "toxic domain"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "toxic growth"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "twister"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "unbound avatar"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "unearth"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "valako's charge"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "vaulting impact"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "vine arrow"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "volatile dead"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "volcanic fissure"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "volcano"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "voltaic grenade"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "voltaic mark"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "vulnerability"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "walking calamity"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "wave of frost"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "whirling assault"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "whirling slash"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "whirlwind lance"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "wind blast"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "wind serpent's fury"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "wing blast"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-skill",
+    "name_en": "wither"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "alchemist's boon"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "align fate"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "archmage"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "arctic armour"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "attrition"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "barkskin"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "barrier invocation"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "berserk"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "black powder blitz"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "blasphemy"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "blink"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "blood boil"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "briarpatch"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "cackling companions"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "called shots"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "cast on block"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "cast on charm use"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "cast on critical"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "cast on dodge"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "cast on elemental ailment"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "cast on melee kill"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "cast on melee stun"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "cast on minion death"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "charge infusion"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "combat frenzy"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "companion"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "convalescence"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "crackling palm"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "curse on block"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "defiance banner"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "discipline"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "dread banner"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "elemental conflux"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "elemental invocation"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "eternal rage"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "feral invocation"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "fire spell on hit"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "fulmination"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "future-past"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "ghost dance"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "grim feast"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "heart of ice"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "herald of ash"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "herald of blood"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "herald of ice"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "herald of plague"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "herald of thunder"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "impurity"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "iron ward"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "kelari's malediction"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "kelari, the tainted sands"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "life remnants"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "lingering illusion"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "magma barrier"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "malice"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "mana remnants"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "manifest weapon"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "mirage archer"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "mirror of refraction"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "navira, the last mirage"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "overwhelming presence"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "plague bearer"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "purity of fire"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "purity of ice"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "purity of lightning"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "raging spirits"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "ravenous swarm"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "reaper's invocation"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "rhoa mount"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "ruzhan, the blazing sword"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "sacrifice"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "scavenged plating"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "shard scavenger"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "siphon elements"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "skeletal arsonist"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "skeletal brute"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "skeletal cleric"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "skeletal frost mage"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "skeletal reaver"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "skeletal sniper"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "skeletal storm mage"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "skeletal warrior"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "sorcery ward"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "spectre"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "spellslinger"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "summon infernal hound"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "supporting fire"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "temporal rift"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "thundergod's wrath"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "time of need"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "trail of caltrops"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "trinity"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "void illusion"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "war banner"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "wind dancer"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "withering presence"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-spirit",
+    "name_en": "wolf pack"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "abiding hex"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "accelerated growth"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "accelerated growth ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "acrimony"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "adhesive grenades i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "adhesive grenades ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "adhesive grenades iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "admixture"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "advancing storm"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "aftershock i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "aftershock ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "aftershock iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "ahn's citadel"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "ailith's chimes"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "alignment i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "alignment ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "alignment iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "amanamu's tithe"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "ambrosia"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "ambrosia ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "ambush"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "ammo conservation i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "ammo conservation ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "ammo conservation iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "ancestral aid"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "ancestral call i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "ancestral call ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "ancestral call iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "arakaali's lust"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "arbiter's ignition"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "arcane surge"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "arjun's medal"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "armour break i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "armour break ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "armour break iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "armour demolisher i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "armour demolisher ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "armour explosion"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "arms length"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "astral projection"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "atalui's bloodletting"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "atziri's allure"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "atziri's impatience"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "auto reload"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "barbs i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "barbs ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "barbs iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "battershout"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "behead i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "behead ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "bhatair's vengeance"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "bidding i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "bidding ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "bidding iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "biting frost i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "biting frost ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "blazing critical"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "bleed i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "bleed ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "bleed iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "bleed iv"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "blind i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "blind ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "blindside"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "bloodlust"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "bone shrapnel"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "boundless energy i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "boundless energy ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "bounty i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "bounty ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "brambleslam"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "branching fissures i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "branching fissures ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "break endurance"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "break posture"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "brink i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "brink ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "brittle armour"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "brutality i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "brutality ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "brutality iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "brutus' brain"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "burgeon i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "burgeon ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "burning inscription"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "bursting plague"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "cadence"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "caltrops"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "cannibalism i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "cannibalism ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "catalysing elements"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "catharsis"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "chain i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "chain ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "chain iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "chaos attunement"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "chaos mastery"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "chaotic freeze"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "charge profusion i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "charge profusion ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "charged mark"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "charged shots i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "charged shots ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "charm bounty"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "cirel's cultivation"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "clarity i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "clarity ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "clash"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "close combat i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "close combat ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "cold attunement"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "cold exposure"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "cold mastery"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "cold penetration"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "combo finisher i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "combo finisher ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "commandment"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "commiserate"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "compressed duration i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "compressed duration ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "concentrated area"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "concoct i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "concoct ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "concussive spells"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "considered casting"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "controlled destruction"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "controlled hazard"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "cool headed"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "cooldown recovery i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "cooldown recovery ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "corpse conservation"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "corrosion"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "corrupting cry i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "corrupting cry ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "coursing current"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "crackling barrier"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "crater"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "crazed minions"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "creeping chill"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "crescendo i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "crescendo ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "crescendo iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "crystalline shards"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "culling strike i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "culling strike ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "culmination i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "culmination ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "cursed ground"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "danse macabre"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "daresso's passion"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "dauntless"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "daze"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "dazing cry"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "dazzle"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "deadly herald"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "deadly poison i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "deadly poison ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "deathmarch"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "decaying hex"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "deep cuts i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "deep cuts ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "deep freeze"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "defy i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "defy ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "delayed gratification"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "delayed reaction"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "deliberation"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "derange"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "desperation"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "devastate"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "dialla's desire"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "direstrike i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "direstrike ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "doedre's undoing"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "dominus' grasp"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "double barrel i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "double barrel ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "double barrel iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "drain ailments"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "durability"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "echoing cry"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "efficiency i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "efficiency ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "einhar's beastrite"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "electrocute"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "electromagnetism"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "elemental armament i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "elemental armament ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "elemental armament iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "elemental army"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "elemental discharge"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "elemental focus"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "embitter"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "encroaching ground"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "enduring impact i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "enduring impact ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "energy barrier"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "energy capacitor"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "energy retention"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "enraged warcry i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "enraged warcry ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "escalating poison"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "esh's radiance"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "essence harvest"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "eternal flame i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "eternal flame ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "eternal flame iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "excise"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "excoriate"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "execrate"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "execute i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "execute ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "execute iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "expanse"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "exploit weakness"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "exposing cry"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "extraction"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "fan the flames"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "fan the flames ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "feeding frenzy i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "feeding frenzy ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "ferocity"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "fiery death"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "fire attunement"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "fire exposure"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "fire mastery"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "fire penetration i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "fire penetration ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "first blood"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "fist of war i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "fist of war ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "fist of war iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "flame pillar"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "flamepierce"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "flow"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "fluke"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "focused curse"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "font of blood"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "font of mana"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "fork"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "fortress i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "fortress ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "freeze"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "freezefork"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "frenzied riposte"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "fresh clip i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "fresh clip ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "frost nexus"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "frostfire"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "frozen spite"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "gambleshot"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "garukhan's resolve"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "glacier"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "haemocrystals"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "hardy totems i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "hardy totems ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "harmonic remnants i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "harmonic remnants ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "hayoxi's fulmination"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "heavy swing"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "heft"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "heightened accuracy i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "heightened accuracy ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "heightened charges"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "heightened curse"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "herbalism i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "herbalism ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "hex bloom"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "hinder"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "hit and run"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "hobble"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "holy descent"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "hourglass"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "hulking minions"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "ice bite i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "ice bite ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "icicle"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "ignite i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "ignite ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "ignite iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "immolate"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "impact shockwave"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "impale"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "impending doom"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "incision"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "inexorable critical i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "inexorable critical ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "infernal legion i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "infernal legion ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "infernal legion iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "inhibitor"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "innervate"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "intense agony"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "ixchel's torment"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "jagged ground i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "jagged ground ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "kalisa's crescendo"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "kaom's madness"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "khatal's rejuvenation"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "knockback"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "kulemak's dominion"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "kurgal's leash"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "last gasp"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "lasting ground"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "lasting shock"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "leverage"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "life bounty"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "life drain"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "life leech i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "life leech ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "life leech iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "lifetap"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "lightning attunement"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "lightning exposure"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "lightning mastery"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "lightning penetration"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "living lightning"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "living lightning ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "lockdown"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "long fuse i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "long fuse ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "longshot i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "longshot ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "loyalty"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "magnetic remnants"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "magnified area i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "magnified area ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "maim"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "malady"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "mana bounty"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "mana flare"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "mana leech"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "mark for death"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "mark for death ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "mark of siphoning"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "mark of siphoning ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "meat shield i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "meat shield ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "minion instability"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "minion mastery"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "minion pact i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "minion pact ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "mobility"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "momentum"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "morgana's tempest"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "multishot i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "multishot ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "murderous intent"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "muster"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "mysticism i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "mysticism ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "nadir"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "neural overload"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "nimble reload"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "nova projectiles i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "nova projectiles ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "oisín's oath"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "opening move"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "outmaneuver"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "overabundance i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "overabundance ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "overabundance iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "overcharge"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "overextend"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "overreach"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "paquate's pact"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "payload"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "perfected endurance"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "perfection"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "perpetual charge"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "persistent ground i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "persistent ground ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "persistent ground iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "physical mastery"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "pierce i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "pierce ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "pierce iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "pin i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "pin ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "pin iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "pinpoint critical"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "poison i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "poison ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "poison iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "poison spores"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "potent exposure"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "potential"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "practical magic i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "practical magic ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "practiced combo"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "precision i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "precision ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "premeditation"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "profanity i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "profanity ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "projectile acceleration i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "projectile acceleration ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "projectile acceleration iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "projectile deceleration i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "projectile deceleration ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "prolonged duration i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "prolonged duration ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "prolonged duration iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "punch through"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "pursuit i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "pursuit ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "pursuit iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "quill burst"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "rage i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "rage ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "rage iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "rageforged i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "rageforged ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "raging cry"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "rakiata's flow"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "rally"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "rapid attacks i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "rapid attacks ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "rapid attacks iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "rapid casting i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "rapid casting ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "rapid casting iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "ratha's assault"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "rearm i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "rearm ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "refraction i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "refraction ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "refraction iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "reinforced totems i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "reinforced totems ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "relentless rage"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "remnant potency i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "remnant potency ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "remnant potency iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "rending apex"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "retaliate i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "retaliate ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "retreat i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "retreat ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "retreat iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "reverberate"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "ricochet i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "ricochet ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "rigwald's ferocity"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "rime"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "rip"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "rising tempest"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "ritualistic curse"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "rupture"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "rusted spikes"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "ruthless"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "sacrificial lamb i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "sacrificial lamb ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "sacrificial offering"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "salvo"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "searing flame i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "searing flame ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "second wind i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "second wind ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "second wind iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "see red"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "selfless remnants"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "shock"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "shock conduction i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "shock conduction ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "shock siphon"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "shocking leap"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "short fuse i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "short fuse ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "sione's temper"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "skittering stone i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "skittering stone ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "slow potency"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "soul drain"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "spar"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "spectral volley"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "spell cascade"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "spell echo"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "splinter totem i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "splinter totem ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "static shocks"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "steadfast i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "steadfast ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "stoicism i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "stoicism ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "stomping ground"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "stormchain"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "stormfire"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "streamlined rounds"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "strong hearted"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "stun i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "stun ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "stun iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "supercritical"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "swift affliction i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "swift affliction ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "swift affliction iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "syzygy"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "tacati's ire"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "tasalio's rhythm"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "tawhoa's tending"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "tear"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "tecrod's revenge"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "tectonic slams"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "thornskin i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "thornskin ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "thrill of the kill"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "thrill of the kill ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "tireless"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "tremors"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "tul's stillness"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "tumult"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "uhtred's augury"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "uhtred's exodus"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "uhtred's omen"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "unabating"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "unbending"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "unbreakable"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "undermine"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "unerring power"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "unleash"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "unsteady tempo"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "untouchable"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "unyielding"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "upheaval i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "upheaval ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "upwelling i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "upwelling ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "urgent totems i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "urgent totems ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "urgent totems iii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "uruk's smelting"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "uul-netol's embrace"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "vanguard i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "vanguard ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "varashta's blessing"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "verglas"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "vilenta's propulsion"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "vitality i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "vitality ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "volatile power"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "volatility"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "volcanic eruption"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "volt"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "warm blooded"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "wildfire"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "wildshards i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "wildshards ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "wind wave"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "window of opportunity i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "window of opportunity ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "withering touch"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "xibaqua's rending"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "xoph's pyre"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "zarokh's refrain"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "zarokh's revolt"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "zenith i"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "zenith ii"
+  },
+  {
+    "game": "poe2",
+    "category": "gem-support",
+    "name_en": "zerphi's infamy"
+  }
+]

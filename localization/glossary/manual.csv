@@ -1,0 +1,160 @@
+game,category,name_en,name_zh,name_tw,source,note
+shared,ui,Path of Exile,流放之路,流亡黯道,official,游戏名称
+poe1,area,The Archives,档案室,檔案室,official,第三章区域
+poe1,area,Aspirants' Plaza,试炼者广场,試煉者廣場,official,迷宫入口区域
+poe1,area,The Upper Sceptre of God,神权之塔上层,神權之塔上層,official,第三章区域
+poe1,area,The Dried Lake,干涸湖岸,乾涸湖岸,official,第四章区域
+poe1,area,The Mines Level 1,漆黑矿坑 1 层,漆黑礦坑：第 1 層,official,第四章区域
+poe1,area,The Mines Level 2,漆黑矿坑 2 层,漆黑礦坑：第 2 層,official,第四章区域
+poe1,area,The Crystal Veins,水晶矿脉,水晶礦脈,official,第四章区域
+poe1,area,The Grand Arena,大竞技场,大競技場,official,第四章区域
+poe1,area,The Belly of the Beast Level 1,巨兽沼泽 1 层,巨獸之腹：第 1 層,official,第四章区域
+poe1,area,The Belly of the Beast Level 2,巨兽沼泽 2 层,巨獸之腹：第 2 層,official,第四章区域
+poe1,boss,Voll,福尔,福爾,official,第四章 Boss 简称
+poe1,area,Chamber of Sins,罪孽之殿,罪孽之殿,official,区域地图简称
+poe1,area,Lunaris Temple,月影神殿,月影神殿,official,区域地图简称
+poe1,area,Merveil's Caverns,海妖洞穴,海妖洞穴,official,第一章区域地图简称
+poe1,area,The Prison,禁灵之狱,禁靈之獄,official,第一章区域地图简称
+poe1,area,The Crypt (2),寂静陵墓 2 楼,靜謐陵墓 2 樓,official,第七章区域
+poe1,area,Temple of Decay (2),坠欲之殿 2 层,腐朽寺廟：第二層,official,第七章区域
+poe1,area,Hidden Underbelly,隐秘腹地,隱密腹地,official,第八章区域
+poe1,area,Karui Shores,卡鲁海滩,卡魯海岸,official,尾声区域
+poe1,boss,Casticus,审判长卡斯提克斯,判官卡斯蒂克斯,official,第五章 Boss 简称
+poe1,boss,Kitava,奇塔弗,奇塔弗,official,第五章 Boss 简称
+poe1,boss,Overseer Krow,监工头克劳,監工庫爾,official,第五章 Boss
+poe1,boss,The Dishonoured Queen,卡鲁长者,拜恥女王,official,第六章 Boss
+poe1,npc,Lilly,丽莉,莉莉,official,NPC 简称
+poe1,boss,Abberath,割裂者艾贝拉斯,堅蹄亡羊艾貝拉斯,official,第六章 Boss 简称
+poe1,boss,Ryslatha,食腐虫后,傀儡女王瑞斯拉薩,official,第六章 Boss 简称
+poe1,boss,Tsoagoth,惊海之王索亚格斯,海洋之王賽根斯,official,第六章 Boss 简称
+poe1,npc,Weylam,威勒姆,威廉,official,NPC 简称
+poe1,boss,Maligaro,马雷格罗,馬雷葛蘿,official,第七章 Boss 简称
+poe1,boss,Greust,受拉克斯操纵的古斯特,叢林之霸古斯特,official,第七章 Boss 简称
+poe1,boss,Gruthkul,格鲁丝克,葛魯斯寇,official,第七章 Boss 简称
+poe1,boss,Arakaali,阿拉卡力,艾爾卡莉,official,第七章 Boss 简称
+poe1,npc,Eramir,艾米尔,艾米爾,official,NPC 简称
+poe1,npc,Helena,赫莲娜,赫蓮娜,official,NPC 简称
+poe1,npc,Silk,斯克,斯克,official,NPC 简称
+poe1,npc,Yeena,伊娜,伊娜,official,NPC 简称
+poe1,lab,cruel_lab,残酷帝王迷宫,殘酷帝王迷宮,official,指南内部简称
+poe1,item,utility_flask,功能药剂,功能藥劑,official,指南内部简称
+poe1,mechanic,vaaled,瓦尔化,瓦爾化,official,指南内部简称
+poe1,mechanic,smuggler's_cache,走私者的秘宝,走私者的祕寶,official,第八章指南内部简称
+poe1,item,scours,重铸石,重鑄石,official,通货简称
+poe1,boss,Doedre,暗语者德瑞,禁忌祭者德瑞,official,第八章 Boss 简称
+poe1,boss,Yugul,恐惧之源尤格尔,恐懼的血兆伊果,official,第八章 Boss 简称
+poe1,boss,Dawn,日耀守卫者-黎明,日耀神諭諸神黎明,official,第八章 Boss 简称
+poe1,boss,Dusk,月影守卫者-暮色,月影神諭諸神黃昏,official,第八章 Boss 简称
+poe1,boss,solaris_&_lunaris,日耀女神与月影女神,永恆白駒日耀神與永恆嬋娟月影神,official,第八章双 Boss 内部简称
+poe1,boss,legion,古灵使徒斗士,古靈軍團,official,第八章指南内部简称
+poe1,npc,Hargan,贺根,賀根,official,NPC 简称
+poe1,mechanic,heist,夺宝,劫盜,official,玩法名称
+poe1,item,delve_fossil,地心化石,掘獄化石,official,第九章指南内部简称
+poe1,gem,transfig._gem,变异宝石,變異寶石,official,第九章指南内部简称
+poe1,boss,Basilisk,蛇怪,草莽巨蜥,official,第九章 Boss 简称
+poe1,boss,Shakari,沙之女神沙卡丽,沙瀑女王夏卡莉,official,第九章 Boss 简称
+poe1,boss,Boulderback,巨石牛魔像,礫石巨獸,official,第九章 Boss 简称
+poe1,boss,Garukhan,风暴女神格鲁坎,颶風女王卡洛翰,official,第九章 Boss 简称
+poe1,boss,Adus,阿杜斯将军,艾杜斯將軍,official,第九章 Boss 简称
+poe1,boss,depraved_trinity,不洁三巨头,墮道三巨頭,official,第九章指南内部简称
+poe1,npc,Petarus,佩塔卢斯和芙安珈,佩塔盧斯和芙安珈,official,NPC 指南简称
+poe1,item,calendar,命运之历,命運之曆,official,第九章彩色任务物品简称
+poe1,item,feather,领袖之羽,絲克瑪之羽,official,第九章彩色任务物品简称
+poe1,boss,Plaguewing,瘟疫之源,病疫死翼,official,第十章 Boss 名称
+poe1,boss,Avarius,重塑之阿瓦留斯,復仇者伊爾莉斯,official,第十章 Boss 简称
+poe1,npc,Kirac,指挥官奇拉克,指揮官基拉克,official,NPC 简称
+poe1,lab,merciless_lab,无情帝王迷宫,無情帝王迷宮,official,指南内部简称
+poe1,item,Facetor's Lens,费斯特的透镜,費斯特之鏡,official,第十章特殊通货
+poe1,ui,inventory,物品栏,物品欄,official,游戏界面术语
+poe1,ui,skilltree,天赋树,天賦樹,official,游戏界面术语
+poe1,ui,ascendancy-tree,升华天赋树,昇華天賦樹,official,游戏界面术语
+poe1,ui,atlas,异界图鉴,異界輿圖,official,游戏界面术语
+poe1,ui,stash,仓库,倉庫,official,游戏界面术语
+poe1,ui,item level,物品等级,物品等級,official,游戏界面术语
+poe1,ui,currency exchange,通货交易,通貨交易,official,游戏界面术语
+poe1,ui,currency,通货,通貨,official,游戏界面术语
+poe1,ui,gem,宝石,寶石,official,游戏界面术语
+poe1,ui,gems,宝石,寶石,official,游戏界面术语
+poe1,ui,map,地图,地圖,official,游戏界面术语
+poe1,ui,maps,地图,地圖,official,游戏界面术语
+poe1,ui,league,赛季,聯盟,official,游戏界面术语
+poe1,mechanic,bestiary,猎魔,獸獵,official,赛季机制
+poe1,mechanic,betrayal,反叛,密教,official,赛季机制
+poe1,mechanic,blight,菌潮,凋落,official,赛季机制
+poe1,mechanic,delirium,迷雾,譫妄,official,赛季机制
+poe1,mechanic,delve,地心,掘獄,official,赛季机制
+poe1,mechanic,expedition,探险,探險,official,赛季机制
+poe1,mechanic,harvest,丰收,豐收,official,赛季机制
+poe1,mechanic,incursion,穿越,穿越,official,赛季机制
+poe1,mechanic,legion,军团,戰亂,official,赛季机制
+poe1,mechanic,ritual,祭祀,祭祀,official,赛季机制
+poe1,mechanic,vaal area,瓦尔区域,瓦爾區域,official,赛季机制
+poe1,mechanic,abyssal depths,深渊地穴,深淵地穴,official,赛季机制
+poe1,mechanic,lab trial,升华试炼,昇華試煉,official,游戏机制
+poe1,mechanic,starfall crater,星落陨坑,星落隕坑,official,游戏机制
+poe1,mechanic,ultimatum,最后通牒,最後通牒,official,赛季机制
+poe1,npc,maven,释界,釋界,official,终局 NPC
+poe1,boss,baran,巴兰,巴倫,official,征服者简称
+poe1,boss,drox,德罗克,德羅克斯,official,征服者简称
+poe1,boss,al-hezmin,奥赫兹敏,奧赫茲明,official,征服者简称
+poe1,boss,veritania,维里塔尼亚,維羅提尼亞,official,征服者简称
+poe1,boss,constrictor,约束者,約束者,official,裂界守卫简称
+poe1,boss,enslaver,奴役者,奴役者,official,裂界守卫简称
+poe1,boss,eradicator,根除者,根除者,official,裂界守卫简称
+poe1,boss,purifier,净化者,淨化者,official,裂界守卫简称
+poe1,npc,nameless seer,无名先知,無名先知,official,游戏 NPC
+poe1,mechanic,reflecting mist,倒影迷雾,倒影之霧,official,游戏机制
+poe1,mechanic,infamous mercenary,恶名雇佣兵,惡名傭兵,official,游戏机制
+poe1,mechanic,high graftblood,高嫁接之血,高嫁接之血,official,游戏机制
+poe1,betrayal,aisling,爱斯林,愛斯林,official,密教成员简称
+poe1,betrayal,cameria,卡美利亚,卡麥歷亞,official,密教成员简称
+poe1,betrayal,elreon,艾尔雷恩,艾爾雷恩,official,密教成员简称
+poe1,betrayal,gravicius,格拉维奇,格拉維奇,official,密教成员简称
+poe1,betrayal,guff,古夫,哥夫,official,密教成员简称
+poe1,betrayal,haku,哈库,哈庫,official,密教成员简称
+poe1,betrayal,hillock,西拉克,西拉克,official,密教成员简称
+poe1,betrayal,it,逃逸怪,竄逃之彼,official,密教成员简称
+poe1,betrayal,janus,杨纳斯,傑納斯,official,密教成员简称
+poe1,betrayal,jorgin,尤尔金,喬恩,official,密教成员简称
+poe1,betrayal,korell,克雷尔,庫歐,official,密教成员简称
+poe1,betrayal,leo,里奥,里歐,official,密教成员简称
+poe1,betrayal,riker,莱克,萊可,official,密教成员简称
+poe1,betrayal,rin,麟玉树,琳,official,密教成员简称
+poe1,betrayal,tora,托拉,托菈,official,密教成员简称
+poe1,betrayal,vagan,瓦甘,瓦甘,official,密教成员简称
+poe1,betrayal,vorici,瓦里西,瓦里西,official,密教成员简称
+poe1,betrayal,transportation,传送使,傳送使,official,密教部门
+poe1,betrayal,fortification,御防使,禦防使,official,密教部门
+poe1,betrayal,research,修研使,修研使,official,密教部门
+poe1,betrayal,intervention,调停使,調停使,official,密教部门
+poe1,betrayal,trans,传送,傳送,official,密教部门缩写
+poe1,betrayal,fort,御防,禦防,official,密教部门缩写
+poe1,betrayal,research,修研,修研,official,密教部门缩写
+poe1,betrayal,inter,调停,調停,official,密教部门缩写
+poe1,sanctum,sanctum archives,圣所档案室,聖域檔案室,official,圣所楼层
+poe1,sanctum,sanctum vaults,圣所宝库,聖域寶庫,official,圣所楼层
+poe1,sanctum,sanctum cathedral,圣所教堂,聖域教堂,official,圣所楼层
+poe1,sanctum,sanctum necropolis,禁域墓场,聖域陵墓,official,圣所楼层
+poe1,sanctum,scriptorium,墓影书坊,墓影書坊,official,圣所房间
+poe1,sanctum,reliquary,圣物间,聖物間,official,圣所房间
+poe1,sanctum,sanctum bellum,圣域战火,聖域戰火,official,圣所房间
+poe1,sanctum,mausoleum,静缢陵墓,靜縊陵墓,official,圣所房间
+poe1,sanctum,abandoned library,废弃图书馆,廢棄圖書館,official,圣所房间
+poe1,sanctum,decrepit cellar,老旧地窖,老舊地窖,official,圣所房间
+poe1,sanctum,halls of worship,信奉厅堂,信奉廳堂,official,圣所房间
+poe1,sanctum,undercroft,教堂之窖,教堂之窖,official,圣所房间
+poe1,sanctum,chambers of inscription,铭文室,銘文室,official,圣所房间
+poe1,sanctum,derelict caverns,弃坑,棄坑,official,圣所房间
+poe1,sanctum,unholy lair,不洁巢穴,不潔巢穴,official,圣所房间
+poe1,sanctum,lost catacombs,失落地下墓冢,失落地下墓塚,official,圣所房间
+poe1,sanctum,holy trials,圣光试炼,聖光試煉,official,圣所房间
+poe1,sanctum,gauntlet,冒险,冒險,official,圣所房间
+poe1,sanctum,crucible,酷刑,酷刑,official,圣所房间
+poe1,sanctum,entombment,埋葬,埋葬,official,圣所房间
+poe1,sanctum,templar annals,圣殿编史,聖殿編史,official,圣所房间
+poe1,sanctum,battlegrounds,战地,戰地,official,圣所房间
+poe1,sanctum,infernum,炼狱,煉獄,official,圣所房间
+poe1,sanctum,desecrated crypt,亵渎地窖,褻瀆地窖,official,圣所房间
+poe1,sanctum,boon,恩赐,恩賜,official,圣所机制
+poe1,sanctum,affliction,苦痛,苦痛,official,圣所机制
+poe1,sanctum,inspiration,启迪,啟迪,official,圣所机制

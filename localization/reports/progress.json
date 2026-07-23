@@ -1,0 +1,284 @@
+{
+  "zh-CN": {
+    "UI.txt": {
+      "total": 886,
+      "statuses": {
+        "reviewed": 886
+      }
+    },
+    "[leveltracker] default guide 2.json": {
+      "total": 476,
+      "statuses": {
+        "untranslated": 476
+      },
+      "acts": {
+        "1": {
+          "total": 103,
+          "statuses": {
+            "untranslated": 103
+          }
+        },
+        "2": {
+          "total": 99,
+          "statuses": {
+            "untranslated": 99
+          }
+        },
+        "3": {
+          "total": 96,
+          "statuses": {
+            "untranslated": 96
+          }
+        },
+        "4": {
+          "total": 92,
+          "statuses": {
+            "untranslated": 92
+          }
+        },
+        "5": {
+          "total": 38,
+          "statuses": {
+            "untranslated": 38
+          }
+        },
+        "6": {
+          "total": 17,
+          "statuses": {
+            "untranslated": 17
+          }
+        },
+        "7": {
+          "total": 31,
+          "statuses": {
+            "untranslated": 31
+          }
+        }
+      }
+    },
+    "[leveltracker] default guide.json": {
+      "total": 628,
+      "statuses": {
+        "reviewed": 628
+      },
+      "acts": {
+        "1": {
+          "total": 63,
+          "statuses": {
+            "reviewed": 63
+          }
+        },
+        "2": {
+          "total": 96,
+          "statuses": {
+            "reviewed": 96
+          }
+        },
+        "3": {
+          "total": 90,
+          "statuses": {
+            "reviewed": 90
+          }
+        },
+        "4": {
+          "total": 45,
+          "statuses": {
+            "reviewed": 45
+          }
+        },
+        "5": {
+          "total": 36,
+          "statuses": {
+            "reviewed": 36
+          }
+        },
+        "6": {
+          "total": 62,
+          "statuses": {
+            "reviewed": 62
+          }
+        },
+        "7": {
+          "total": 70,
+          "statuses": {
+            "reviewed": 70
+          }
+        },
+        "8": {
+          "total": 71,
+          "statuses": {
+            "reviewed": 71
+          }
+        },
+        "9": {
+          "total": 56,
+          "statuses": {
+            "reviewed": 56
+          }
+        },
+        "10": {
+          "total": 39,
+          "statuses": {
+            "reviewed": 39
+          }
+        }
+      }
+    },
+    "client.txt": {
+      "total": 322,
+      "statuses": {
+        "reviewed": 48,
+        "untranslated": 266,
+        "needs-review": 8
+      }
+    },
+    "help tooltips.json": {
+      "total": 1080,
+      "statuses": {
+        "untranslated": 932,
+        "reviewed": 148
+      }
+    }
+  },
+  "zh-TW": {
+    "UI.txt": {
+      "total": 886,
+      "statuses": {
+        "reviewed": 886
+      }
+    },
+    "[leveltracker] default guide 2.json": {
+      "total": 476,
+      "statuses": {
+        "untranslated": 476
+      },
+      "acts": {
+        "1": {
+          "total": 103,
+          "statuses": {
+            "untranslated": 103
+          }
+        },
+        "2": {
+          "total": 99,
+          "statuses": {
+            "untranslated": 99
+          }
+        },
+        "3": {
+          "total": 96,
+          "statuses": {
+            "untranslated": 96
+          }
+        },
+        "4": {
+          "total": 92,
+          "statuses": {
+            "untranslated": 92
+          }
+        },
+        "5": {
+          "total": 38,
+          "statuses": {
+            "untranslated": 38
+          }
+        },
+        "6": {
+          "total": 17,
+          "statuses": {
+            "untranslated": 17
+          }
+        },
+        "7": {
+          "total": 31,
+          "statuses": {
+            "untranslated": 31
+          }
+        }
+      }
+    },
+    "[leveltracker] default guide.json": {
+      "total": 628,
+      "statuses": {
+        "reviewed": 628
+      },
+      "acts": {
+        "1": {
+          "total": 63,
+          "statuses": {
+            "reviewed": 63
+          }
+        },
+        "2": {
+          "total": 96,
+          "statuses": {
+            "reviewed": 96
+          }
+        },
+        "3": {
+          "total": 90,
+          "statuses": {
+            "reviewed": 90
+          }
+        },
+        "4": {
+          "total": 45,
+          "statuses": {
+            "reviewed": 45
+          }
+        },
+        "5": {
+          "total": 36,
+          "statuses": {
+            "reviewed": 36
+          }
+        },
+        "6": {
+          "total": 62,
+          "statuses": {
+            "reviewed": 62
+          }
+        },
+        "7": {
+          "total": 70,
+          "statuses": {
+            "reviewed": 70
+          }
+        },
+        "8": {
+          "total": 71,
+          "statuses": {
+            "reviewed": 71
+          }
+        },
+        "9": {
+          "total": 56,
+          "statuses": {
+            "reviewed": 56
+          }
+        },
+        "10": {
+          "total": 39,
+          "statuses": {
+            "reviewed": 39
+          }
+        }
+      }
+    },
+    "client.txt": {
+      "total": 322,
+      "statuses": {
+        "reviewed": 26,
+        "untranslated": 288,
+        "needs-review": 8
+      }
+    },
+    "help tooltips.json": {
+      "total": 1080,
+      "statuses": {
+        "untranslated": 932,
+        "reviewed": 148
+      }
+    }
+  }
+}

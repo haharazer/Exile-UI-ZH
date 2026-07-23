@@ -1,0 +1,9 @@
+{
+  "generated_at": "2026-07-23T05:53:15.181053+00:00",
+  "policy": "Simplified Chinese prose with official Traditional Chinese game terms",
+  "translation_units": 1662,
+  "curated_entries": 1670,
+  "excluded_files": [
+    "client.txt"
+  ]
+}
