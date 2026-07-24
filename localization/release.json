@@ -1,7 +1,7 @@
 {
-  "version": "v0.1.0-preview.3",
+  "version": "v0.1.0-preview.4",
   "release_date": "2026-07-24",
-  "title": "Exile UI 中文本地化预览版 3",
+  "title": "Exile UI 中文本地化预览版 4",
   "archive_layout": "exile-ui-root",
   "locales": [
     "zh-CN",
@@ -23,13 +23,37 @@
     "purpose": "显示软件内界面语言选择并提供完整英文回退",
     "localized": false
   },
-  "runtime_patch": {
-    "source": "localization/tools/apply_runtime_patch.ps1",
-    "archive_name": "apply-runtime-patch.ps1",
-    "installer_source": "localization/release-assets/install-runtime-patch.cmd",
-    "installer_archive_name": "install-runtime-patch.cmd",
+  "language_package": {
     "instructions_source": "localization/release-assets/安装说明.txt",
     "instructions_archive_name": "安装说明.txt",
-    "required": true
+    "modifies_upstream_source": false
+  },
+  "runtime_patch": {
+    "required": false,
+    "package_name": "Exile-UI-runtime-compat-{version}.zip",
+    "modifies_upstream_source": true,
+    "creates_backup": true,
+    "assets": [
+      {
+        "source": "localization/tools/apply_runtime_patch.ps1",
+        "archive_name": "apply-runtime-patch.ps1"
+      },
+      {
+        "source": "localization/tools/restore_runtime_patch.ps1",
+        "archive_name": "restore-runtime-patch.ps1"
+      },
+      {
+        "source": "localization/release-assets/install-runtime-patch.cmd",
+        "archive_name": "install-runtime-patch.cmd"
+      },
+      {
+        "source": "localization/release-assets/restore-runtime-patch.cmd",
+        "archive_name": "restore-runtime-patch.cmd"
+      },
+      {
+        "source": "localization/release-assets/兼容补丁说明.txt",
+        "archive_name": "兼容补丁说明.txt"
+      }
+    ]
   }
 }

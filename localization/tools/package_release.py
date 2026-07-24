@@ -80,16 +80,30 @@ def create_archive(
                 add_bytes(archive, member, data, zip_time)
                 members[member] = sha256_bytes(data)
 
-        runtime_patch = config.get("runtime_patch", {})
-        for source_key, archive_key in (
-            ("source", "archive_name"),
-            ("installer_source", "installer_archive_name"),
-            ("instructions_source", "instructions_archive_name"),
-        ):
-            source = ROOT / runtime_patch.get(source_key, "")
-            member = runtime_patch.get(archive_key, "")
-            if not source.is_file() or not member:
-                raise SystemExit(f"missing runtime release asset: {source_key}")
+        instructions = config.get("language_package", {})
+        source = ROOT / instructions.get("instructions_source", "")
+        member = instructions.get("instructions_archive_name", "")
+        if not source.is_file() or not member:
+            raise SystemExit("missing language-package instructions")
+        data = release_asset_bytes(source)
+        add_bytes(archive, member, data, zip_time)
+        members[member] = sha256_bytes(data)
+    return members
+
+
+def create_runtime_archive(
+    path: Path,
+    config: dict[str, Any],
+    zip_time: tuple[int, int, int, int, int, int],
+) -> dict[str, str]:
+    members: dict[str, str] = {}
+    runtime_patch = config["runtime_patch"]
+    with zipfile.ZipFile(path, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as archive:
+        for asset in runtime_patch["assets"]:
+            source = ROOT / asset["source"]
+            member = asset["archive_name"]
+            if not source.is_file():
+                raise SystemExit(f"missing runtime release asset: {source}")
             data = release_asset_bytes(source)
             add_bytes(archive, member, data, zip_time)
             members[member] = sha256_bytes(data)
@@ -134,12 +148,19 @@ def verify_release_scope(config: dict[str, Any]) -> None:
         raise SystemExit("compatibility client must be explicitly marked as non-localized")
 
     if config.get("archive_layout") != "exile-ui-root":
-        raise SystemExit("preview.3 packages must use the Exile UI root layout")
+        raise SystemExit("language packages must use the Exile UI root layout")
+    language_package = config.get("language_package", {})
+    instructions = ROOT / language_package.get("instructions_source", "")
+    if not instructions.is_file():
+        raise SystemExit(f"missing language-package instructions: {instructions}")
+
     runtime_patch = config.get("runtime_patch", {})
-    if runtime_patch.get("required") is not True:
-        raise SystemExit("runtime patch must be marked as required")
-    for source_key in ("source", "installer_source", "instructions_source"):
-        source = ROOT / runtime_patch.get(source_key, "")
+    if runtime_patch.get("required") is not False:
+        raise SystemExit("runtime patch must be explicitly marked as optional")
+    if not runtime_patch.get("package_name") or not runtime_patch.get("assets"):
+        raise SystemExit("runtime patch package is not configured")
+    for asset in runtime_patch["assets"]:
+        source = ROOT / asset.get("source", "")
         if not source.is_file():
             raise SystemExit(f"missing runtime release asset: {source}")
 
@@ -179,6 +200,16 @@ def main() -> None:
         "sha256": sha256_bytes(combined_path.read_bytes()),
         "size": combined_path.stat().st_size,
         "members": combined_members,
+    }
+
+    runtime_name = config["runtime_patch"]["package_name"].format(version=version)
+    runtime_path = output / runtime_name
+    runtime_members = create_runtime_archive(runtime_path, config, zip_time)
+    archives[runtime_name] = {
+        "sha256": sha256_bytes(runtime_path.read_bytes()),
+        "size": runtime_path.stat().st_size,
+        "members": runtime_members,
+        "optional": True,
     }
 
     upstream_manifest = WORK / "state" / "upstream-manifest.json"

@@ -4,6 +4,7 @@ param(
 
 $ErrorActionPreference = "Stop"
 $utf16 = New-Object System.Text.UnicodeEncoding($false, $true)
+$patchVersion = "v0.1.0-preview.4"
 
 if ([string]::IsNullOrWhiteSpace($ExileUiRoot)) {
     $rootCandidates = @(
@@ -41,6 +42,7 @@ if (!(Test-Path -LiteralPath $settingsPath) -or
 }
 
 $settings = Read-NormalizedUtf16 $settingsPath
+$settingsNeedsPatch = $false
 
 $languageOriginal = @'
 		Case "language":
@@ -58,6 +60,7 @@ $languagePatched = @'
 '@
 if ($settings.Contains($languageOriginal)) {
     $settings = $settings.Replace($languageOriginal, $languagePatched)
+    $settingsNeedsPatch = $true
 } elseif (!$settings.Contains($languagePatched)) {
     throw "The language-switch block does not match the supported Exile UI version."
 }
@@ -137,12 +140,13 @@ $layoutPatched = @'
 '@
 if ($settings.Contains($layoutOriginal)) {
     $settings = $settings.Replace($layoutOriginal, $layoutPatched)
+    $settingsNeedsPatch = $true
 } elseif (!$settings.Contains($layoutPatched)) {
     throw "The settings-window layout block does not match the supported Exile UI version."
 }
-Write-Utf16 $settingsPath $settings
 
 $gui = Read-NormalizedUtf16 $guiPath
+$guiNeedsPatch = $false
 $radialOriginal = @'
 	active := (vars.radial.active = "menu" ? "menu" : "macros"), height := 4 * settings[(active = "menu" ? "general" : "macros")].wMenu, toggle := !toggle, GUI := "radial_menu" toggle
 '@
@@ -158,6 +162,7 @@ $radialPatched = @'
 '@
 if ($gui.Contains($radialOriginal)) {
     $gui = $gui.Replace($radialOriginal, $radialPatched)
+    $guiNeedsPatch = $true
 } elseif (!$gui.Contains($radialPatched)) {
     throw "The radial-menu size block does not match the supported Exile UI version."
 }
@@ -170,6 +175,7 @@ $progressPatched = @'
 '@
 if ($gui.Contains($progressOriginal)) {
     $gui = $gui.Replace($progressOriginal, $progressPatched)
+    $guiNeedsPatch = $true
 } elseif (!$gui.Contains($progressPatched)) {
     throw "The radial-menu progress block does not match the supported Exile UI version."
 }
@@ -182,6 +188,7 @@ $macroLabelPatched = @'
 '@
 if ($gui.Contains($macroLabelOriginal)) {
     $gui = $gui.Replace($macroLabelOriginal, $macroLabelPatched)
+    $guiNeedsPatch = $true
 } elseif (!$gui.Contains($macroLabelPatched)) {
     throw "The radial-menu macro-label block does not match the supported Exile UI version."
 }
@@ -229,12 +236,13 @@ LLK_FontDimensions(size, ByRef font_height_x, ByRef font_width_x)
 '@
 if ($gui.Contains($fontDimensionsOriginal)) {
     $gui = $gui.Replace($fontDimensionsOriginal, $fontDimensionsPatched)
+    $guiNeedsPatch = $true
 } elseif (!$gui.Contains($fontDimensionsPatched)) {
     throw "The font-dimension function does not match the supported Exile UI version."
 }
-Write-Utf16 $guiPath $gui
 
 $main = Read-NormalizedUtf16 $mainPath
+$mainNeedsPatch = $false
 $startupOriginal = @'
 If (check := LLK_IniRead("ini" vars.poe_version "\config.ini", "versions", "reload settings"))
 {
@@ -252,9 +260,44 @@ If (check := LLK_IniRead("ini" vars.poe_version "\config.ini", "versions", "relo
 '@
 if ($main.Contains($startupOriginal)) {
     $main = $main.Replace($startupOriginal, $startupPatched)
+    $mainNeedsPatch = $true
 } elseif (!$main.Contains($startupPatched)) {
     throw "The startup restore block does not match the supported Exile UI version."
 }
-Write-Utf16 $mainPath $main
+
+if (!$settingsNeedsPatch -and !$guiNeedsPatch -and !$mainNeedsPatch) {
+    Write-Output "The Exile UI runtime compatibility patch is already applied. No files were changed."
+    exit 0
+}
+
+$timestamp = Get-Date -Format "yyyyMMdd-HHmmss"
+$backupRoot = Join-Path $ExileUiRoot "localization-backup\$patchVersion-$timestamp"
+$targets = @(
+    @{ Path = $mainPath; Relative = "Exile UI.ahk"; Text = $main; Change = $mainNeedsPatch },
+    @{ Path = $settingsPath; Relative = "modules\settings menu.ahk"; Text = $settings; Change = $settingsNeedsPatch },
+    @{ Path = $guiPath; Relative = "modules\GUI.ahk"; Text = $gui; Change = $guiNeedsPatch }
+)
+
+foreach ($target in $targets) {
+    $backupPath = Join-Path $backupRoot $target.Relative
+    $backupParent = Split-Path -Parent $backupPath
+    New-Item -ItemType Directory -Path $backupParent -Force | Out-Null
+    Copy-Item -LiteralPath $target.Path -Destination $backupPath
+}
+
+try {
+    foreach ($target in $targets) {
+        if ($target.Change) {
+            Write-Utf16 $target.Path $target.Text
+        }
+    }
+} catch {
+    foreach ($target in $targets) {
+        $backupPath = Join-Path $backupRoot $target.Relative
+        Copy-Item -LiteralPath $backupPath -Destination $target.Path -Force
+    }
+    throw "Runtime patch failed and the original files were restored from: $backupRoot`n$($_.Exception.Message)"
+}
 
 Write-Output "Exile UI runtime compatibility patch applied successfully."
+Write-Output "Original files were backed up to: $backupRoot"

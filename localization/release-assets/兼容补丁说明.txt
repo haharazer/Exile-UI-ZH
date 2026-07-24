@@ -1,0 +1,41 @@
+Exile UI 中文界面可选运行时兼容补丁
+====================================
+
+用途
+----
+
+仅在切换中文语言或打开 ESC 径向菜单时出现以下错误才建议安装：
+
+- Invalid option: x y w h
+- Invalid option: w
+
+该补丁会修改以下上游源文件：
+
+- Exile UI.ahk
+- modules\settings menu.ahk
+- modules\GUI.ahk
+
+安装
+----
+
+1. 完全退出 Exile UI，包括系统托盘中的后台进程。
+2. 将本压缩包内的全部文件解压到 Exile UI 根目录，与 Exile UI.ahk 同级。
+3. 双击 install-runtime-patch.cmd。
+
+安全机制
+--------
+
+- 写入前会先验证所有目标代码片段；任一不匹配时不会修改任何文件。
+- 写入前会把三个原文件完整备份到：
+  localization-backup\v0.1.0-preview.4-日期时间
+- 写入中途失败时会自动恢复本次备份。
+- 重复安装会检测到补丁已经存在，不会重复修改。
+
+还原
+----
+
+1. 完全退出 Exile UI。
+2. 双击 restore-runtime-patch.cmd。
+3. 脚本会使用最近一次 preview.4 备份恢复三个原文件。
+
+上游 Exile UI 更新后不要盲目重装旧补丁。若提示版本不匹配，请等待适配新版的兼容补丁。

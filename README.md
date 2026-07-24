@@ -13,19 +13,17 @@
 1. 从 GitHub Releases 下载简中、繁中或双语言 ZIP。
 2. 完全退出 Exile UI，包括系统托盘中的后台进程。
 3. 将压缩包内的全部文件解压到 Exile UI 根目录，与 `Exile UI.ahk` 同级。
-4. 双击 `install-runtime-patch.cmd`。
-5. 启动 Exile UI，在设置的“常规/UI”区域选择 `zh-CN` 或 `zh-TW`。
+4. 启动 Exile UI，在设置的“常规/UI”区域选择 `zh-CN` 或 `zh-TW`。
 
-运行时补丁会修复中文字体尺寸测量和切换语言后的 GUI 报错。上游 Exile UI 更新可能
-覆盖补丁；若问题重新出现，请重新运行安装脚本。补丁遇到不兼容的上游代码时会停止，
-不会进行模糊替换。
+三个主语言包只包含 `data` 目录文件，不修改 Exile UI 源码。仅在切换语言或打开 ESC
+径向菜单时遇到 `Invalid option` 报错，才需要另行下载同版本的可选
+`Exile-UI-runtime-compat` 补丁。补丁会先完整备份三个目标源文件，并附带还原脚本。
 
 ## 文档
 
-- [当前版本状态与已知问题](localization/docs/STATUS-v0.1.0-preview.3.md)
+- [当前版本状态与已知问题](localization/docs/STATUS-v0.1.0-preview.4.md)
 - [本地化规则](localization/docs/LOCALIZATION-RULES.md)
 - [故障排查](localization/docs/TROUBLESHOOTING.md)
 - [发布与版本管理流程](localization/docs/RELEASE-PROCESS.md)
 
 本项目与 Grinding Gear Games 及 Exile UI 原作者无隶属关系。
-
