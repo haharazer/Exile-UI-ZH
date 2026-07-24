@@ -1,0 +1,21 @@
+--- a/modules/settings menu.ahk
++++ b/modules/settings menu.ahk
+@@
+ 		Case "language":
+ 			IniWrite, % LLK_ControlGet(vars.hwnd.settings.language), % "ini" vars.poe_version "\config.ini", settings, language
+-			IniWrite, % vars.settings.active, % "ini" vars.poe_version "\config.ini", Versions, reload settings
++			;The language files are loaded during startup. Do not restore the settings window after this reload:
++			;on some systems the restored GUI has no dimensions yet and Gui Show receives an empty x/y/w/h string.
++			IniDelete, % "ini" vars.poe_version "\config.ini", Versions, reload settings
+ 			Reload
+ 			ExitApp
+--- a/Exile UI.ahk
++++ b/Exile UI.ahk
+@@
+ If (check := LLK_IniRead("ini" vars.poe_version "\config.ini", "versions", "reload settings"))
+ {
+-	Settings_menu(check,, 0)
++	;Clear the one-shot marker first, so a GUI error cannot make every later launch fail.
+ 	IniDelete, % "ini" vars.poe_version "\config.ini", Versions, reload settings
++	Settings_menu(check,, 0)
+ }
