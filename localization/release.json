@@ -1,7 +1,8 @@
 {
-  "version": "v0.1.0-preview.2",
+  "version": "v0.1.0-preview.3",
   "release_date": "2026-07-24",
-  "title": "Exile UI 中文本地化预览版 2",
+  "title": "Exile UI 中文本地化预览版 3（待发布）",
+  "archive_layout": "exile-ui-root",
   "locales": [
     "zh-CN",
     "zh-TW"
@@ -21,5 +22,14 @@
     "source": "data/english/client.txt",
     "purpose": "显示软件内界面语言选择并提供完整英文回退",
     "localized": false
+  },
+  "runtime_patch": {
+    "source": "localization/tools/apply_runtime_patch.ps1",
+    "archive_name": "apply-runtime-patch.ps1",
+    "installer_source": "localization/release-assets/install-runtime-patch.cmd",
+    "installer_archive_name": "install-runtime-patch.cmd",
+    "instructions_source": "localization/release-assets/安装说明.txt",
+    "instructions_archive_name": "安装说明.txt",
+    "required": true
   }
 }

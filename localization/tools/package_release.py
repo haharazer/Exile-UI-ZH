@@ -29,6 +29,15 @@ def sha256_bytes(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
 
 
+def release_asset_bytes(path: Path) -> bytes:
+    """Normalize user-facing installer text for reproducible Windows archives."""
+    text = path.read_text(encoding="utf-8-sig")
+    text = text.replace("\r\n", "\n").replace("\r", "\n")
+    if path.suffix.lower() in {".cmd", ".txt"}:
+        text = text.replace("\n", "\r\n")
+    return text.encode("utf-8")
+
+
 def add_bytes(
     archive: zipfile.ZipFile,
     name: str,
@@ -63,9 +72,27 @@ def create_archive(
                 if not source.is_file():
                     raise SystemExit(f"missing release file: {source}")
                 data = source.read_bytes()
-                member = f"{locale}/{name}"
+                member = (
+                    f"data/{locale}/{name}"
+                    if config.get("archive_layout") == "exile-ui-root"
+                    else f"{locale}/{name}"
+                )
                 add_bytes(archive, member, data, zip_time)
                 members[member] = sha256_bytes(data)
+
+        runtime_patch = config.get("runtime_patch", {})
+        for source_key, archive_key in (
+            ("source", "archive_name"),
+            ("installer_source", "installer_archive_name"),
+            ("instructions_source", "instructions_archive_name"),
+        ):
+            source = ROOT / runtime_patch.get(source_key, "")
+            member = runtime_patch.get(archive_key, "")
+            if not source.is_file() or not member:
+                raise SystemExit(f"missing runtime release asset: {source_key}")
+            data = release_asset_bytes(source)
+            add_bytes(archive, member, data, zip_time)
+            members[member] = sha256_bytes(data)
     return members
 
 
@@ -105,6 +132,16 @@ def verify_release_scope(config: dict[str, Any]) -> None:
         raise SystemExit(f"missing compatibility client: {compatibility_source}")
     if compatibility.get("localized") is not False:
         raise SystemExit("compatibility client must be explicitly marked as non-localized")
+
+    if config.get("archive_layout") != "exile-ui-root":
+        raise SystemExit("preview.3 packages must use the Exile UI root layout")
+    runtime_patch = config.get("runtime_patch", {})
+    if runtime_patch.get("required") is not True:
+        raise SystemExit("runtime patch must be marked as required")
+    for source_key in ("source", "installer_source", "instructions_source"):
+        source = ROOT / runtime_patch.get(source_key, "")
+        if not source.is_file():
+            raise SystemExit(f"missing runtime release asset: {source}")
 
 
 def main() -> None:

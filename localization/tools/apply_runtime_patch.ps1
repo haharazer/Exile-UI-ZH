@@ -1,9 +1,27 @@
 param(
-    [string]$ExileUiRoot = (Resolve-Path (Join-Path $PSScriptRoot "..\..")).Path
+    [string]$ExileUiRoot = ""
 )
 
 $ErrorActionPreference = "Stop"
 $utf16 = New-Object System.Text.UnicodeEncoding($false, $true)
+
+if ([string]::IsNullOrWhiteSpace($ExileUiRoot)) {
+    $rootCandidates = @(
+        $PSScriptRoot,
+        (Join-Path $PSScriptRoot "..\..")
+    )
+    foreach ($candidate in $rootCandidates) {
+        $resolved = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($candidate)
+        if (Test-Path -LiteralPath (Join-Path $resolved "Exile UI.ahk")) {
+            $ExileUiRoot = $resolved
+            break
+        }
+    }
+}
+if ([string]::IsNullOrWhiteSpace($ExileUiRoot)) {
+    throw "Exile UI root was not detected. Pass -ExileUiRoot with the installation path."
+}
+$ExileUiRoot = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($ExileUiRoot)
 
 function Read-NormalizedUtf16([string]$Path) {
     return [IO.File]::ReadAllText($Path).Replace("`r`n", "`n")

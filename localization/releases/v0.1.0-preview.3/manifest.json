@@ -1,0 +1,90 @@
+{
+  "version": "v0.1.0-preview.3",
+  "release_date": "2026-07-24",
+  "title": "Exile UI 中文本地化预览版 3（待发布）",
+  "archive_layout": "exile-ui-root",
+  "locales": [
+    "zh-CN",
+    "zh-TW"
+  ],
+  "included_files": [
+    "UI.txt",
+    "client.txt",
+    "help tooltips.json",
+    "[leveltracker] default guide.json",
+    "[leveltracker] areas.json"
+  ],
+  "excluded_incomplete_files": [
+    "[leveltracker] default guide 2.json"
+  ],
+  "compatibility_client": {
+    "file": "client.txt",
+    "source": "data/english/client.txt",
+    "purpose": "显示软件内界面语言选择并提供完整英文回退",
+    "localized": false
+  },
+  "runtime_patch": {
+    "source": "localization/tools/apply_runtime_patch.ps1",
+    "archive_name": "apply-runtime-patch.ps1",
+    "installer_source": "localization/release-assets/install-runtime-patch.cmd",
+    "installer_archive_name": "install-runtime-patch.cmd",
+    "instructions_source": "localization/release-assets/安装说明.txt",
+    "instructions_archive_name": "安装说明.txt",
+    "required": true
+  },
+  "upstream_manifest_sha256": "d76e23c92211f7bcdb9319936a18c75e513bd61371adfdb1ec96d2109c6d1216",
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "ok": true
+  },
+  "archives": {
+    "Exile-UI-zh-CN-v0.1.0-preview.3.zip": {
+      "sha256": "a4a3b57455db3dd24f18617285c364a1a599df85f9299edc8634364d7910a03c",
+      "size": 67694,
+      "members": {
+        "data/zh-CN/UI.txt": "c990a705b6c4b6355846bca9c7722dbb1c3b9f35fb0922e90f9e9a1ced7692d6",
+        "data/zh-CN/client.txt": "7f146b119fb5872eab5e7c064ffb0160ef77b3b5203031ccc6eea9f1903b2e7c",
+        "data/zh-CN/help tooltips.json": "80a860c8ec8d6f13296bf1aa763ee9bdc4ccba436ea104f91d18070a3a4ebc88",
+        "data/zh-CN/[leveltracker] default guide.json": "91bb53a744256f18f9c2926beb7ecba3fecd6a860a2fdcf03107df61597b7257",
+        "data/zh-CN/[leveltracker] areas.json": "8af864d1752bad3dee4c4b600bd7ca562de2d4cbab6d4674794361f78e7b89c0",
+        "apply-runtime-patch.ps1": "7cf1840235d65cac1530dd3f1d39d6946e996f3c1e4dd9e1ccb64ec7a9d80e2e",
+        "install-runtime-patch.cmd": "c638ccabd74cfe164e0bf570add09b420683949747f2cc5e9ef0aff58df61a18",
+        "安装说明.txt": "4ce5a67277e2bb661ea6fa427a7d2a6f8704fadc3fc77f330b39e51669ba4f81"
+      }
+    },
+    "Exile-UI-zh-TW-v0.1.0-preview.3.zip": {
+      "sha256": "2b71527d43a4062b3cf496eccd83dcf2d84547022a7667fabb820143ddd7917d",
+      "size": 67882,
+      "members": {
+        "data/zh-TW/UI.txt": "2842dfcde54408ebae203ab7eab837c029e727987f9fb22b6421c736c37a3df4",
+        "data/zh-TW/client.txt": "7f146b119fb5872eab5e7c064ffb0160ef77b3b5203031ccc6eea9f1903b2e7c",
+        "data/zh-TW/help tooltips.json": "53d581bb07adc79900daefd78002c559d9c7004bf22784eb43d2070decff200d",
+        "data/zh-TW/[leveltracker] default guide.json": "493d61207859989b88cf8ba78bdf8006ef51979f6b9a471cabe083384d43db68",
+        "data/zh-TW/[leveltracker] areas.json": "923f047326a073658a7183b04d367a0939f64fbe2c182e0021624413b45f6d08",
+        "apply-runtime-patch.ps1": "7cf1840235d65cac1530dd3f1d39d6946e996f3c1e4dd9e1ccb64ec7a9d80e2e",
+        "install-runtime-patch.cmd": "c638ccabd74cfe164e0bf570add09b420683949747f2cc5e9ef0aff58df61a18",
+        "安装说明.txt": "4ce5a67277e2bb661ea6fa427a7d2a6f8704fadc3fc77f330b39e51669ba4f81"
+      }
+    },
+    "Exile-UI-zh-CN_zh-TW-v0.1.0-preview.3.zip": {
+      "sha256": "1f21e91c8b7e88afa883375ae08de44f5f4adecd3259b66857f40deb82f0b51b",
+      "size": 131351,
+      "members": {
+        "data/zh-CN/UI.txt": "c990a705b6c4b6355846bca9c7722dbb1c3b9f35fb0922e90f9e9a1ced7692d6",
+        "data/zh-CN/client.txt": "7f146b119fb5872eab5e7c064ffb0160ef77b3b5203031ccc6eea9f1903b2e7c",
+        "data/zh-CN/help tooltips.json": "80a860c8ec8d6f13296bf1aa763ee9bdc4ccba436ea104f91d18070a3a4ebc88",
+        "data/zh-CN/[leveltracker] default guide.json": "91bb53a744256f18f9c2926beb7ecba3fecd6a860a2fdcf03107df61597b7257",
+        "data/zh-CN/[leveltracker] areas.json": "8af864d1752bad3dee4c4b600bd7ca562de2d4cbab6d4674794361f78e7b89c0",
+        "data/zh-TW/UI.txt": "2842dfcde54408ebae203ab7eab837c029e727987f9fb22b6421c736c37a3df4",
+        "data/zh-TW/client.txt": "7f146b119fb5872eab5e7c064ffb0160ef77b3b5203031ccc6eea9f1903b2e7c",
+        "data/zh-TW/help tooltips.json": "53d581bb07adc79900daefd78002c559d9c7004bf22784eb43d2070decff200d",
+        "data/zh-TW/[leveltracker] default guide.json": "493d61207859989b88cf8ba78bdf8006ef51979f6b9a471cabe083384d43db68",
+        "data/zh-TW/[leveltracker] areas.json": "923f047326a073658a7183b04d367a0939f64fbe2c182e0021624413b45f6d08",
+        "apply-runtime-patch.ps1": "7cf1840235d65cac1530dd3f1d39d6946e996f3c1e4dd9e1ccb64ec7a9d80e2e",
+        "install-runtime-patch.cmd": "c638ccabd74cfe164e0bf570add09b420683949747f2cc5e9ef0aff58df61a18",
+        "安装说明.txt": "4ce5a67277e2bb661ea6fa427a7d2a6f8704fadc3fc77f330b39e51669ba4f81"
+      }
+    }
+  }
+}

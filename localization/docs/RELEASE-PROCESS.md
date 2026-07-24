@@ -44,8 +44,15 @@ python localization/tools/package_release.py
 - `SHA256SUMS.txt`；
 - 发布说明。
 
-每个单语言压缩包内部以 `zh-CN/` 或 `zh-TW/` 为顶层目录，可直接解压到 Exile UI 的
-`data` 目录。
+从 `v0.1.0-preview.3` 起，压缩包使用 Exile UI 根目录布局：
+
+- `data/zh-CN/` 和/或 `data/zh-TW/`：语言文件；
+- `apply-runtime-patch.ps1`：中文字体与语言切换 GUI 兼容补丁；
+- `install-runtime-patch.cmd`：用户双击运行的补丁入口；
+- `安装说明.txt`：安装、更新与卸载说明。
+
+用户应将压缩包完整解压到 Exile UI 根目录，而不是 `data` 目录。运行时补丁脚本对
+目标代码做精确匹配；遇到不兼容的上游版本会停止，不会继续模糊替换。
 
 ## Git 流程
 
@@ -62,8 +69,8 @@ python localization/tools/package_release.py
 ```powershell
 git status --short
 git add .gitignore localization data/zh-CN data/zh-TW
-git commit -m "release: Exile UI Chinese v0.1.0-preview.2"
-git tag -a v0.1.0-preview.2 -m "Add in-app language selection compatibility"
+git commit -m "release: Exile UI Chinese v0.1.0-preview.3"
+git tag -a v0.1.0-preview.3 -m "Package localized UI with runtime compatibility patch"
 ```
 
 打标签前必须确认压缩包校验值与 `SHA256SUMS.txt` 一致。

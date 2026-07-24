@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-07-23T05:46:04.105932+00:00",
+  "generated_at": "2026-07-24T10:51:54.088515+00:00",
   "new": [],
   "changed": [],
   "removed": [],
@@ -28,8 +28,7 @@
   ],
   "units_zh-CN": {
     "counts": {
-      "unchanged": 2312,
-      "new": 1080,
+      "unchanged": 3392,
       "removed": 0
     },
     "changed": [],
@@ -37,8 +36,7 @@
   },
   "units_zh-TW": {
     "counts": {
-      "unchanged": 2312,
-      "new": 1080,
+      "unchanged": 3392,
       "removed": 0
     },
     "changed": [],
