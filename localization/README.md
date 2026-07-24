@@ -5,12 +5,12 @@
 
 ## 当前预览版
 
-首个可用预览版为 `v0.1.0-preview.1`。详细资料：
+当前预览版为 `v0.1.0-preview.2`。详细资料：
 
 - [本地化规则](docs/LOCALIZATION-RULES.md)
-- [完成度、已解决问题与已知限制](docs/STATUS-v0.1.0-preview.1.md)
+- [当前完成度、兼容方案与已知限制](docs/STATUS-v0.1.0-preview.2.md)
 - [发布与 Git 流程](docs/RELEASE-PROCESS.md)
-- [预览版发布说明](releases/v0.1.0-preview.1/RELEASE_NOTES.md)
+- [预览版发布说明](releases/v0.1.0-preview.2/RELEASE_NOTES.md)
 
 ## 设计原则
 

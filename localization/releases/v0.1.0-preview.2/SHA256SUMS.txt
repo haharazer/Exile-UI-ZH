@@ -1,0 +1,3 @@
+3b032c6c2df4b419244ff33b75f7c82da4c4e1a7994da82f86cae4f35f081209  Exile-UI-zh-CN-v0.1.0-preview.2.zip
+7ec5f5eab959700b143f1c0e204b1b3b7d6e5e4a6e5487b8fc520df210524fe1  Exile-UI-zh-CN_zh-TW-v0.1.0-preview.2.zip
+0ac07b715e8b183616242d8a96bc40cbf568d38a24d11ba24f622ed9b2929f09  Exile-UI-zh-TW-v0.1.0-preview.2.zip

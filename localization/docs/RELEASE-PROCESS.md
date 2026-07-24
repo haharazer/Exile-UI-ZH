@@ -22,14 +22,16 @@ python localization/tools/package_release.py
 ```
 
 使用 `--allow-partial` 是为了生成包含英文回退内容的 `help tooltips.json`。发布脚本使用白名单，
-只打包以下四个文件：
+只打包以下五个文件：
 
 - `UI.txt`
+- `client.txt`（从 `data/english/client.txt` 取得的完整兼容副本）
 - `help tooltips.json`
 - `[leveltracker] default guide.json`
 - `[leveltracker] areas.json`
 
-脚本明确排除 `client.txt` 和 PoE2 指南，并根据构建报告验证 UI、PoE1 指南和区域表是否完整。
+脚本明确排除 PoE2 指南，并根据构建报告验证 UI、PoE1 指南和区域表是否完整。发布用
+`client.txt` 不读取开发中的部分译文，而是强制取自上游英文原版。
 
 ## 产物
 
@@ -60,9 +62,8 @@ python localization/tools/package_release.py
 ```powershell
 git status --short
 git add .gitignore localization data/zh-CN data/zh-TW
-git commit -m "release: Exile UI Chinese v0.1.0-preview.1"
-git tag -a v0.1.0-preview.1 -m "First usable PoE1 Chinese preview"
+git commit -m "release: Exile UI Chinese v0.1.0-preview.2"
+git tag -a v0.1.0-preview.2 -m "Add in-app language selection compatibility"
 ```
 
 打标签前必须确认压缩包校验值与 `SHA256SUMS.txt` 一致。
-

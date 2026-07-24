@@ -31,8 +31,12 @@
 | `[leveltracker] default guide.json` | PoE1 主线指南 | 完整发布 |
 | `[leveltracker] areas.json` | `areaid...` 的运行时地名 | 完整发布 |
 | `help tooltips.json` | 按钮及帮助提示 | 发布完整 JSON；已翻译主线相关部分，其余保留英文 |
-| `client.txt` | 客户端日志/OCR 精确匹配 | 未完成，不发布 |
+| `client.txt` | 客户端日志/OCR 精确匹配 | 中文翻译未完成；预览包发布完整英文兼容副本 |
 | `[leveltracker] default guide 2.json` | PoE2 指南 | 二期，不发布 |
+
+预览包中的 `client.txt` 与上游英文原版逐字节一致，仅用于让设置页检测到语言目录、显示
+界面语言下拉框，并避免缺键产生 `0000`。它不代表中文客户端日志/OCR 已适配。不得用部分
+翻译的开发版 `client.txt` 替代这份完整兼容文件。
 
 `help tooltips.json` 是独立资源。中文目录缺少它时，程序会整体回退到英文提示。该文件在程序
 启动时载入，更新后必须彻底退出并重新启动 Exile UI。
@@ -123,4 +127,3 @@ AHK 渲染器按 ASCII 空格切分颜色作用域。中文标点和汉字不能
 4. 重新生成术语库、应用策展批次、运行 `hybridize-tw`。
 5. 依次执行测试、双语言构建、`validate` 和 `progress`。
 6. 只有发布清单允许的文件才能进入压缩包。
-

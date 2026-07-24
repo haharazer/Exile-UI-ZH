@@ -1,20 +1,25 @@
 {
-  "version": "v0.1.0-preview.1",
-  "release_date": "2026-07-23",
-  "title": "Exile UI 中文本地化首个可用预览版",
+  "version": "v0.1.0-preview.2",
+  "release_date": "2026-07-24",
+  "title": "Exile UI 中文本地化预览版 2",
   "locales": [
     "zh-CN",
     "zh-TW"
   ],
   "included_files": [
     "UI.txt",
+    "client.txt",
     "help tooltips.json",
     "[leveltracker] default guide.json",
     "[leveltracker] areas.json"
   ],
   "excluded_incomplete_files": [
-    "client.txt",
     "[leveltracker] default guide 2.json"
-  ]
+  ],
+  "compatibility_client": {
+    "file": "client.txt",
+    "source": "data/english/client.txt",
+    "purpose": "显示软件内界面语言选择并提供完整英文回退",
+    "localized": false
+  }
 }
-
