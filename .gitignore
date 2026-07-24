@@ -2,6 +2,7 @@
 # upstream Exile-UI application.
 /*
 !/.gitignore
+!/README.md
 !/localization/
 !/localization/**
 !/data/
@@ -18,4 +19,3 @@
 # Local interpreter caches.
 **/__pycache__/
 **/*.pyc
-

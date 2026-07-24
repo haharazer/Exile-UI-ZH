@@ -1,0 +1,31 @@
+# Exile UI 中文本地化
+
+这是 [Exile UI](https://github.com/Lailloken/Exile-UI) 的非官方简体中文与繁中术语版
+本地化项目。
+
+- `zh-CN`：简体中文叙述及简中客户端游戏术语。
+- `zh-TW`：简体中文叙述及繁中客户端游戏术语。
+- 当前范围：PoE1 第 1–10 章主线指南、区域名称、软件 UI 和主线追踪器相关提示。
+- 暂未包含：PoE2 指南，以及中文客户端日志、物品文本和 OCR 的完整适配。
+
+## 安装
+
+1. 从 GitHub Releases 下载简中、繁中或双语言 ZIP。
+2. 完全退出 Exile UI，包括系统托盘中的后台进程。
+3. 将压缩包内的全部文件解压到 Exile UI 根目录，与 `Exile UI.ahk` 同级。
+4. 双击 `install-runtime-patch.cmd`。
+5. 启动 Exile UI，在设置的“常规/UI”区域选择 `zh-CN` 或 `zh-TW`。
+
+运行时补丁会修复中文字体尺寸测量和切换语言后的 GUI 报错。上游 Exile UI 更新可能
+覆盖补丁；若问题重新出现，请重新运行安装脚本。补丁遇到不兼容的上游代码时会停止，
+不会进行模糊替换。
+
+## 文档
+
+- [当前版本状态与已知问题](localization/docs/STATUS-v0.1.0-preview.3.md)
+- [本地化规则](localization/docs/LOCALIZATION-RULES.md)
+- [故障排查](localization/docs/TROUBLESHOOTING.md)
+- [发布与版本管理流程](localization/docs/RELEASE-PROCESS.md)
+
+本项目与 Grinding Gear Games 及 Exile UI 原作者无隶属关系。
+

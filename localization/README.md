@@ -5,7 +5,7 @@
 
 ## 当前预览版
 
-当前待发布版本为 `v0.1.0-preview.3`。详细资料：
+当前发布版本为 `v0.1.0-preview.3`。详细资料：
 
 - [本地化规则](docs/LOCALIZATION-RULES.md)
 - [当前完成度、兼容方案与已知限制](docs/STATUS-v0.1.0-preview.3.md)
