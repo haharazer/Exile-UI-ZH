@@ -75,3 +75,13 @@ git tag -a v0.1.0-preview.5 -m "Minimize optional ESC readiness patch"
 ```
 
 打标签前必须确认压缩包校验值与 `SHA256SUMS.txt` 一致。
+
+## 旧补丁清理
+
+新版补丁发布后，GitHub Releases 不再保留可供下载的旧运行时补丁，避免用户误装：
+
+- preview.4 这类补丁独立发布的版本，只删除旧 `Exile-UI-runtime-compat` 附件；
+- preview.3 这类补丁混入语言包的版本，删除整个 GitHub Release；
+- Git 标签、提交记录和仓库内历史构建产物继续保留，便于审计与必要时恢复。
+
+旧版本的纯语言包可以保留，但 Release 说明应标记为已被新版取代。
