@@ -1,7 +1,7 @@
 {
-  "version": "v0.1.0-preview.4",
+  "version": "v0.1.0-preview.5",
   "release_date": "2026-07-24",
-  "title": "Exile UI 中文本地化预览版 4",
+  "title": "Exile UI 中文本地化预览版 5",
   "archive_layout": "exile-ui-root",
   "locales": [
     "zh-CN",

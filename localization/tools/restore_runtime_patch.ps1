@@ -22,26 +22,21 @@ $ExileUiRoot = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFrom
 
 if ([string]::IsNullOrWhiteSpace($BackupPath)) {
     $backupBase = Join-Path $ExileUiRoot "localization-backup"
-    $latest = Get-ChildItem -LiteralPath $backupBase -Directory -Filter "v0.1.0-preview.4-*" -ErrorAction SilentlyContinue |
+    $latest = Get-ChildItem -LiteralPath $backupBase -Directory -Filter "v0.1.0-preview.5-*" -ErrorAction SilentlyContinue |
         Sort-Object Name -Descending |
         Select-Object -First 1
     if ($null -eq $latest) {
-        throw "No preview.4 runtime-patch backup was found under: $backupBase"
+        throw "No preview.5 runtime-patch backup was found under: $backupBase"
     }
     $BackupPath = $latest.FullName
 }
 $BackupPath = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($BackupPath)
 
-$relativeFiles = @("Exile UI.ahk", "modules\settings menu.ahk", "modules\GUI.ahk")
-foreach ($relative in $relativeFiles) {
-    $source = Join-Path $BackupPath $relative
-    if (!(Test-Path -LiteralPath $source)) {
-        throw "Backup is incomplete; missing: $source"
-    }
+$relative = "modules\hotkeys.ahk"
+$source = Join-Path $BackupPath $relative
+if (!(Test-Path -LiteralPath $source)) {
+    throw "Backup is incomplete; missing: $source"
 }
 
-foreach ($relative in $relativeFiles) {
-    Copy-Item -LiteralPath (Join-Path $BackupPath $relative) -Destination (Join-Path $ExileUiRoot $relative) -Force
-}
-
-Write-Output "Original Exile UI source files were restored from: $BackupPath"
+Copy-Item -LiteralPath $source -Destination (Join-Path $ExileUiRoot $relative) -Force
+Write-Output "Original modules\hotkeys.ahk restored from: $BackupPath"

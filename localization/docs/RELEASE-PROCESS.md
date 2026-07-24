@@ -50,8 +50,10 @@ python localization/tools/package_release.py
 - `安装说明.txt`：安装与卸载说明。
 
 三个主语言包不得包含任何会修改上游源码的脚本。运行时兼容补丁必须作为第四个独立、
-可选的 `Exile-UI-runtime-compat` 包发布。补丁写入前必须完成全部精确匹配和完整备份，
-并提供一键还原脚本；遇到不兼容的上游版本时必须在写入前停止。
+可选的 `Exile-UI-runtime-compat` 包发布。当前补丁只能修改
+`modules/hotkeys.ahk` 的 ESC 就绪检查，不能重新加入字体测量、GUI 布局或语言切换
+改写。补丁写入前必须完成全部精确匹配和完整备份，并提供一键还原脚本；遇到不兼容
+的上游版本时必须在写入前停止。
 
 ## Git 流程
 
@@ -68,8 +70,8 @@ python localization/tools/package_release.py
 ```powershell
 git status --short
 git add .gitignore localization data/zh-CN data/zh-TW
-git commit -m "release: Exile UI Chinese v0.1.0-preview.4"
-git tag -a v0.1.0-preview.4 -m "Separate language packs from optional runtime patch"
+git commit -m "release: Exile UI Chinese v0.1.0-preview.5"
+git tag -a v0.1.0-preview.5 -m "Minimize optional ESC readiness patch"
 ```
 
 打标签前必须确认压缩包校验值与 `SHA256SUMS.txt` 一致。

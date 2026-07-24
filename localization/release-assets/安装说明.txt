@@ -10,8 +10,8 @@ Exile UI 中文语言包安装说明
 4. 打开设置的“常规/UI”区域，在语言下拉框中选择 zh-CN 或 zh-TW。
 
 如果切换语言或打开 ESC 径向菜单时出现 Invalid option 报错，可另行下载同版本的
-Exile-UI-runtime-compat 可选兼容补丁。兼容补丁会修改上游源码，安装前会自动备份，
-并附带一键还原脚本；不遇到相关问题时无需安装。
+Exile-UI-runtime-compat 可选兼容补丁。该补丁只修改 modules\hotkeys.ahk，安装前会
+自动备份并附带一键还原脚本。如果等待软件加载完成后再长按 ESC 一切正常，则无需安装。
 
 说明：
 

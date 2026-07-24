@@ -1,31 +1,46 @@
 # 故障排查
 
-## 切换 UI 语言后提示 `Invalid option: x y w h`
+## 切换语言后长按 ESC 出现 `Invalid option: w`
 
-现象：在设置页切换 `zh-CN` 或 `zh-TW` 后，Exile UI 重载并在
-`modules/settings menu.ahk` 的 `Gui Show` 处退出。
+### 已确认的原因
 
-原因：`Settings_menu()` 创建新窗口后立即通过 `WinGetPos` 读取尺寸。在部分环境中，
-尤其是语言切换后的第一次打开，系统会短暂返回空尺寸；原代码未经验证就向
-`Gui Show` 传入空的 `x/y/w/h` 参数。语言切换原本还会写入一次性的
-`[versions] reload settings` 标记，因此重载时也可能触发同一问题。
+切换 UI 语言会触发 Exile UI `Reload`。静态 ESC 热键会在重载初始化期间提前生效，
+但径向菜单依赖的 `settings.hotkeys`、`settings.qol`、图片缓存、`wMenu` 和显示器信息
+还未必全部建立。若用户在这个短暂窗口长按 ESC，`Gui_RadialMenu()` 可能收到空宽度。
 
-此问题不影响纯语言文件。只有实际遇到报错时，才需要下载同版本的独立
-`Exile-UI-runtime-compat` 可选兼容补丁。补丁由
-`localization/tools/apply_runtime_patch.ps1` 应用，包含以下保护：
+径向菜单原本还使用 `Loop_main` 定时器缓存的鼠标坐标。首次定时器尚未运行时，该坐标
+为空，因此按钮也可能出现在屏幕左上角。
 
-1. 切换语言后只重载语言文件，不再自动恢复设置窗口；
-2. 其他功能需要恢复设置窗口时，先清除一次性标记，再尝试创建窗口，避免启动循环。
-3. 打开设置窗口时验证尺寸、坐标与显示器信息；数据无效时改用
-   `AutoSize Center`，显示成功后再保存真实窗口尺寸。
-4. 字体尺寸测量使用隐藏布局、并发保护和数值回退；径向菜单也会在
-   `wMenu` 缺失时重新测量，避免 `modules/GUI.ahk` 报
-   `Invalid option: w`。
+简中和繁中 `UI.txt` 与英文基线的键集合已经校验完整；该问题不是语言包缺键导致。
+语言切换只是通过 Reload 暴露了上游已有的启动时序窗口，理论上其他触发 Reload 的
+操作也可能遇到。
 
-补丁会修改三个上游 AHK 源文件。执行前会验证全部目标代码，并把原文件备份到
-`localization-backup`；可通过 `restore-runtime-patch.cmd` 使用最近一次备份还原。
-三个主语言包不包含这些脚本，也不会修改上游源码。
+### 不安装补丁的处理
 
-若旧版本已经进入循环，可先删除对应 `ini/config.ini`（PoE 1）或
-`ini2/config.ini`（PoE 2）中 `[versions]` 下的 `reload settings=...` 行，再启动程序。
-这不会清除已选择的 `language=zh-CN` 或 `language=zh-TW`。
+切换语言后等待 Exile UI 完成加载，再长按 ESC。报错通常只结束当次热键线程，不会
+破坏语言文件或配置；加载完成后软件一般可继续使用。
+
+### 可选最小补丁
+
+确实需要消除这个操作窗口时，可安装同版本独立发布的
+`Exile-UI-runtime-compat`。它只修改 `modules/hotkeys.ahk`：
+
+1. 径向菜单依赖未就绪时，等待 ESC 松开并结束本次热键；
+2. 菜单打开前调用现有 `MouseHover()`，即时刷新鼠标坐标。
+
+它不修改主程序、GUI/设置窗口布局、字体测量、语言切换逻辑、语言数据或用户配置。
+详细判断依据与取舍见补丁包内 `兼容补丁说明.txt`。
+
+安装脚本会精确匹配目标代码，完整备份一个源文件到
+`localization-backup\v0.1.0-preview.5-日期时间`，失败时回滚，并提供一键还原。
+
+## 不按 ESC 也出现 `Invalid option: x y w h`
+
+这不属于当前最小补丁覆盖的 ESC 启动竞态。请不要为隐藏症状而安装旧版宽补丁；保留
+完整报错截图、Exile UI 版本、触发步骤以及是否刚发生 Reload，再单独反馈分析。
+
+## 已安装 preview.4 宽补丁
+
+preview.4 的可选补丁曾修改三个 AHK 文件并加入字体及 GUI 尺寸回退。若已安装，先用
+preview.4 包内的 `restore-runtime-patch.cmd` 恢复其备份，再按需安装 preview.5
+最小补丁。不要直接叠加两个版本。
