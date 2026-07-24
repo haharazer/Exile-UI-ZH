@@ -17,6 +17,9 @@
 2. 其他功能需要恢复设置窗口时，先清除一次性标记，再尝试创建窗口，避免启动循环。
 3. 打开设置窗口时验证尺寸、坐标与显示器信息；数据无效时改用
    `AutoSize Center`，显示成功后再保存真实窗口尺寸。
+4. 字体尺寸测量使用隐藏布局、并发保护和数值回退；径向菜单也会在
+   `wMenu` 缺失时重新测量，避免 `modules/GUI.ahk` 报
+   `Invalid option: w`。
 
 若旧版本已经进入循环，可先删除对应 `ini/config.ini`（PoE 1）或
 `ini2/config.ini`（PoE 2）中 `[versions]` 下的 `reload settings=...` 行，再启动程序。

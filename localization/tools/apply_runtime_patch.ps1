@@ -14,8 +14,11 @@ function Write-Utf16([string]$Path, [string]$Text) {
 }
 
 $settingsPath = Join-Path $ExileUiRoot "modules\settings menu.ahk"
+$guiPath = Join-Path $ExileUiRoot "modules\GUI.ahk"
 $mainPath = Join-Path $ExileUiRoot "Exile UI.ahk"
-if (!(Test-Path -LiteralPath $settingsPath) -or !(Test-Path -LiteralPath $mainPath)) {
+if (!(Test-Path -LiteralPath $settingsPath) -or
+    !(Test-Path -LiteralPath $guiPath) -or
+    !(Test-Path -LiteralPath $mainPath)) {
     throw "Exile UI source files were not found under: $ExileUiRoot"
 }
 
@@ -120,6 +123,98 @@ if ($settings.Contains($layoutOriginal)) {
     throw "The settings-window layout block does not match the supported Exile UI version."
 }
 Write-Utf16 $settingsPath $settings
+
+$gui = Read-NormalizedUtf16 $guiPath
+$radialOriginal = @'
+	active := (vars.radial.active = "menu" ? "menu" : "macros"), height := 4 * settings[(active = "menu" ? "general" : "macros")].wMenu, toggle := !toggle, GUI := "radial_menu" toggle
+'@
+$radialPatched = @'
+	active := (vars.radial.active = "menu" ? "menu" : "macros"), menu_settings := settings[(active = "menu" ? "general" : "macros")]
+	height := 4 * menu_settings.wMenu
+	If !IsNumber(height) || (height <= 0)
+	{
+		LLK_FontDimensions(menu_settings.sMenu, font_height, font_width)
+		menu_settings.wMenu := font_width, height := 4 * font_width
+	}
+	toggle := !toggle, GUI := "radial_menu" toggle
+'@
+if ($gui.Contains($radialOriginal)) {
+    $gui = $gui.Replace($radialOriginal, $radialPatched)
+} elseif (!$gui.Contains($radialPatched)) {
+    throw "The radial-menu size block does not match the supported Exile UI version."
+}
+
+$progressOriginal = @'
+			Gui, %GUI%: Add, Progress, % style " w" height + 2 " h" height + 2 " Disabled BackgroundTrans Hidden Border HWNDhwnd"
+'@
+$progressPatched = @'
+			Gui, %GUI%: Add, Progress, % style " w" (height + 2) " h" (height + 2) " Disabled BackgroundTrans Hidden Border HWNDhwnd"
+'@
+if ($gui.Contains($progressOriginal)) {
+    $gui = $gui.Replace($progressOriginal, $progressPatched)
+} elseif (!$gui.Contains($progressPatched)) {
+    throw "The radial-menu progress block does not match the supported Exile UI version."
+}
+
+$macroLabelOriginal = @'
+			Gui, %GUI%: Add, Text, % style " w" height + 2 " h" height + 2 " Center 0x200 BackgroundTrans Border HWNDhwnd0", % settings.macros["label_" val]
+'@
+$macroLabelPatched = @'
+			Gui, %GUI%: Add, Text, % style " w" (height + 2) " h" (height + 2) " Center 0x200 BackgroundTrans Border HWNDhwnd0", % settings.macros["label_" val]
+'@
+if ($gui.Contains($macroLabelOriginal)) {
+    $gui = $gui.Replace($macroLabelOriginal, $macroLabelPatched)
+} elseif (!$gui.Contains($macroLabelPatched)) {
+    throw "The radial-menu macro-label block does not match the supported Exile UI version."
+}
+
+$fontDimensionsOriginal = @'
+LLK_FontDimensions(size, ByRef font_height_x, ByRef font_width_x)
+{
+	local
+	global vars
+
+	Gui, font_size: New, -DPIScale -Caption +LastFound +AlwaysOnTop +ToolWindow +Border
+	Gui, font_size: Margin, 0, 0
+	Gui, font_size: Color, Black
+	Gui, font_size: Font, % "cWhite s"size, % vars.system.font
+	Gui, font_size: Add, Text, % "Border HWNDhwnd", % "7"
+	GuiControlGet, font_check_, Pos, % hwnd
+	font_height_x := font_check_h
+	font_width_x := font_check_w
+	Gui, font_size: Destroy
+}
+'@
+$fontDimensionsPatched = @'
+LLK_FontDimensions(size, ByRef font_height_x, ByRef font_width_x)
+{
+	local
+	global vars
+	static toggle := 0
+
+	size := IsNumber(size) && (size > 0) ? size : 10
+	font_height_x := Max(1, Round(size * 1.5)), font_width_x := Max(1, Round(size * 0.75))
+	GUI_name := "font_size" (toggle := !toggle)
+	Critical
+	Gui, %GUI_name%: New, -DPIScale -Caption +LastFound +AlwaysOnTop +ToolWindow +Border
+	Gui, %GUI_name%: Margin, 0, 0
+	Gui, %GUI_name%: Color, Black
+	Gui, %GUI_name%: Font, % "cWhite s" size, % vars.system.font
+	Gui, %GUI_name%: Add, Text, % "Border HWNDhwnd", % "7"
+	Gui, %GUI_name%: Show, Hide AutoSize
+	ControlGetPos,,, measured_width, measured_height,, % "ahk_id " hwnd
+	If IsNumber(measured_height) && IsNumber(measured_width) && (measured_height > 0) && (measured_width > 0)
+		font_height_x := measured_height, font_width_x := measured_width
+	Gui, %GUI_name%: Destroy
+	Critical, Off
+}
+'@
+if ($gui.Contains($fontDimensionsOriginal)) {
+    $gui = $gui.Replace($fontDimensionsOriginal, $fontDimensionsPatched)
+} elseif (!$gui.Contains($fontDimensionsPatched)) {
+    throw "The font-dimension function does not match the supported Exile UI version."
+}
+Write-Utf16 $guiPath $gui
 
 $main = Read-NormalizedUtf16 $mainPath
 $startupOriginal = @'
