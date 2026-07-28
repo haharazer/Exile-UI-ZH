@@ -4,72 +4,72 @@
     "size": 9130
   },
   "[leveltracker] areas.json": {
-    "sha256": "bcac218b0858c53e713cea30327400c86db8bc5ef4134205c9dfe69e06b79b27",
-    "size": 15492
+    "sha256": "d71e89545206338c4d501d021065c3f1f88d2bf57391db694eb5ca58bb02722a",
+    "size": 16348
   },
   "[leveltracker] default guide 2.json": {
-    "sha256": "1137491519c5286d39d8ab410c9e15ec9225212915e5d5c412fc9075cfc40a48",
-    "size": 34216
+    "sha256": "d2c7c54fa1131a1c8d732d3235745bc3539688a8c0d3fbabd96633ad3af284ff",
+    "size": 35060
   },
   "[leveltracker] default guide.json": {
-    "sha256": "dfbd5045e3ab15bde291068edb61bf456482867f8adb577b6c4436e696084c88",
-    "size": 43332
+    "sha256": "40c7cac676047091a3b3b42b5db9f23215e55a82b9c6b23b2ef5b9b742b96eab",
+    "size": 45222
   },
   "[leveltracker] gems 2.json": {
     "sha256": "64828812d959eae4e9a4c24b79b0c49d48bc60c5143aa6235b606df8c928953f",
     "size": 26338
   },
   "[leveltracker] gems.json": {
-    "sha256": "0e991aa43af2755143a1c6ef5947f978864b46a8cad1db5f1a50af2aa12c51cc",
-    "size": 148333
+    "sha256": "2e26b08a2c571cdbcab011fd2f85344cf7fece2f93e19da07f9d3a5bcf7082c8",
+    "size": 157359
   },
   "[sanctum] relics 2.json": {
-    "sha256": "6c99aaa13689942a630670d0775434709d0c5154dd75304669c454b79babd16b",
-    "size": 2850
+    "sha256": "4bb7bf7a59381903961f1619556418fd8edf00ebd278502e880d1c3074aa738e",
+    "size": 2888
   },
   "[sanctum] relics.json": {
-    "sha256": "f6375eb677efa153a05c380e78ec26b36495fb4c9635f7c9ec1dc72a2d3a954e",
-    "size": 2854
+    "sha256": "d57e5d8f866cde392959cb4e5713b8425407e1065af134008f49c77a7d158546",
+    "size": 2890
   },
   "anoints 2.json": {
-    "sha256": "2c60a3e57be702d69bcac9afeadb87797d470b8ba7411598847d4d344c937707",
-    "size": 149766
+    "sha256": "3bc9e17ebe50f92a09fbf1d0e2af1a72b61fd7df989d1a7accd5eda477890d25",
+    "size": 155730
   },
   "anoints.json": {
-    "sha256": "67c27da5b71a30be8487af2012f3cee6978c085250b80ccb155e8b2cfa483491",
-    "size": 110250
+    "sha256": "c17a650fc83590420328f8c194db74899c055800100872b80ffbbb81129301c4",
+    "size": 110585
   },
   "Betrayal.json": {
-    "sha256": "2f368326c941d4acb42d81455b9a41aa852d6d63b4e5598b2c022f5052900bad",
-    "size": 7488
+    "sha256": "93e6158ac1804d4051f324db15b74ad2f26f58bd2b9d5ebca395d5e4425dad72",
+    "size": 7514
   },
   "client.txt": {
-    "sha256": "7f146b119fb5872eab5e7c064ffb0160ef77b3b5203031ccc6eea9f1903b2e7c",
-    "size": 26886
+    "sha256": "fbf857e316439adb90509e320d69504220864a887d1353878d94eb6d06273061",
+    "size": 27397
   },
   "essences.json": {
     "sha256": "9bc94a79376a9a5d5af100cee100dbe79a0c81e6f10be9c0f7a64b5f2afb9149",
     "size": 61579
   },
   "help tooltips.json": {
-    "sha256": "e1ead81c5c4e199a3b458559ba9dac3231188b240cbd89642d88ded2b63b1ee9",
-    "size": 106252
+    "sha256": "ce1f746793da147226fc063e08e5b9370e3e9bba1eaf462032f21a0ce9ed7098",
+    "size": 108883
   },
   "map-info 2.txt": {
     "sha256": "3c651319a21ed7ed659ef30e40125e6cd63f6baf31cc64d892537eee108d6b68",
     "size": 8308
   },
   "map-info.txt": {
-    "sha256": "15293c6ad4158a5b457a1e871a84e9169a4b1772149715492c2eecc6f4edd782",
-    "size": 23704
+    "sha256": "87bb8b67ae5e6895c308d78c5e3983aa6960f548c95cd420d1d967996e73c8fd",
+    "size": 23761
   },
   "maps 2.json": {
-    "sha256": "8ecd73ea4afa0a27ecb2497413a28c5a70c29c7ba2e58f32d34acd43f99e6c8e",
-    "size": 11646
+    "sha256": "ee6db53131ff37b6218e5e08102ff2dc3c528715c0c08416c0da909520631ef6",
+    "size": 12195
   },
   "mercenaries.json": {
-    "sha256": "40063e867729b97694e9d72d11d3c7d1d6ae5c9f804cea28cf8e91e086e919e2",
-    "size": 2427
+    "sha256": "c1a3e1c5403462e6460ed21cc5f5b7e0a88382f72509fd008c72e2510c94da04",
+    "size": 2481
   },
   "timeless jewels.json": {
     "sha256": "76caf0bd87794ba023d560a56727ffa893789f43af142563b801f5dbf3503aa2",
@@ -80,7 +80,7 @@
     "size": 33614
   },
   "UI.txt": {
-    "sha256": "d59ea98cf0d88ad9940d1720eac2260b9b747bee274cb15fe95098f9c7a9e24a",
-    "size": 59120
+    "sha256": "7869496ab608ce78786600d39e9644c5a32fc8cce5111a7c0fd318d47e70ff8b",
+    "size": 60559
   }
 }

@@ -72,10 +72,10 @@ Exile UI 的 ESC 热键在脚本启动期间已经生效，但径向菜单依赖
 
 - 写入前精确验证两个目标代码片段；任一不匹配时不修改文件。
 - 修改前完整备份 modules\hotkeys.ahk 到：
-  localization-backup\v0.1.0-preview.5-日期时间
+  localization-backup\v0.1.0-preview.6-日期时间
 - 写入失败时自动恢复。
 - 重复安装不会重复修改或重复创建备份。
-- 完全退出 Exile UI 后双击 restore-runtime-patch.cmd，即可使用最近一次 preview.5
+- 完全退出 Exile UI 后双击 restore-runtime-patch.cmd，即可使用最近一次 preview.6
   备份还原。
 
 如果你能接受切换语言后等待几秒再长按 ESC，最保守的选择是不安装此补丁。

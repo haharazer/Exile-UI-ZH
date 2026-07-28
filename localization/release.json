@@ -1,7 +1,13 @@
 {
-  "version": "v0.1.0-preview.5",
-  "release_date": "2026-07-24",
-  "title": "Exile UI 中文本地化预览版 5",
+  "version": "v0.1.0-preview.6",
+  "release_date": "2026-07-28",
+  "title": "Exile UI 中文本地化预览版 6",
+  "upstream": {
+    "exile_ui_version": "v1.64.1",
+    "exile_ui_commit": "6d8b7152db0411a4def84cf8fe2ea79a04f51ba7",
+    "language_template_commit": "7f37f84799849b5c61636e4f8da11418959cd7d9",
+    "path_of_exile_version": "3.29"
+  },
   "archive_layout": "exile-ui-root",
   "locales": [
     "zh-CN",

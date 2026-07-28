@@ -70,8 +70,8 @@ python localization/tools/package_release.py
 ```powershell
 git status --short
 git add .gitignore localization data/zh-CN data/zh-TW
-git commit -m "release: Exile UI Chinese v0.1.0-preview.5"
-git tag -a v0.1.0-preview.5 -m "Minimize optional ESC readiness patch"
+git commit -m "release: Exile UI Chinese v0.1.0-preview.6"
+git tag -a v0.1.0-preview.6 -m "Sync Path of Exile 3.29 updates"
 ```
 
 打标签前必须确认压缩包校验值与 `SHA256SUMS.txt` 一致。

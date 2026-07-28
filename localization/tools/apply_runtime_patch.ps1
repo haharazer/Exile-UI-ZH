@@ -4,7 +4,7 @@ param(
 
 $ErrorActionPreference = "Stop"
 $utf16 = New-Object System.Text.UnicodeEncoding($false, $true)
-$patchVersion = "v0.1.0-preview.5"
+$patchVersion = "v0.1.0-preview.6"
 
 if ([string]::IsNullOrWhiteSpace($ExileUiRoot)) {
     $rootCandidates = @(

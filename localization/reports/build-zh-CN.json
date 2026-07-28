@@ -1,7 +1,7 @@
 {
   "UI.txt": {
-    "translated": 886,
-    "total": 886,
+    "translated": 887,
+    "total": 887,
     "built": true
   },
   "[leveltracker] default guide 2.json": {
@@ -20,8 +20,8 @@
     "built": true
   },
   "help tooltips.json": {
-    "translated": 148,
-    "total": 1080,
+    "translated": 153,
+    "total": 1083,
     "built": true
   },
   "[leveltracker] areas.json": {

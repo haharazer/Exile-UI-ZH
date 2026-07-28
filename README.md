@@ -22,7 +22,7 @@
 
 ## 文档
 
-- [当前版本状态与已知问题](localization/docs/STATUS-v0.1.0-preview.5.md)
+- [当前版本状态与已知问题](localization/docs/STATUS-v0.1.0-preview.6.md)
 - [本地化规则](localization/docs/LOCALIZATION-RULES.md)
 - [故障排查](localization/docs/TROUBLESHOOTING.md)
 - [发布与版本管理流程](localization/docs/RELEASE-PROCESS.md)

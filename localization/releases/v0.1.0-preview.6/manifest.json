@@ -1,0 +1,126 @@
+{
+  "version": "v0.1.0-preview.6",
+  "release_date": "2026-07-28",
+  "title": "Exile UI 中文本地化预览版 6",
+  "upstream": {
+    "exile_ui_version": "v1.64.1",
+    "exile_ui_commit": "6d8b7152db0411a4def84cf8fe2ea79a04f51ba7",
+    "language_template_commit": "7f37f84799849b5c61636e4f8da11418959cd7d9",
+    "path_of_exile_version": "3.29"
+  },
+  "archive_layout": "exile-ui-root",
+  "locales": [
+    "zh-CN",
+    "zh-TW"
+  ],
+  "included_files": [
+    "UI.txt",
+    "client.txt",
+    "help tooltips.json",
+    "[leveltracker] default guide.json",
+    "[leveltracker] areas.json"
+  ],
+  "excluded_incomplete_files": [
+    "[leveltracker] default guide 2.json"
+  ],
+  "compatibility_client": {
+    "file": "client.txt",
+    "source": "data/english/client.txt",
+    "purpose": "显示软件内界面语言选择并提供完整英文回退",
+    "localized": false
+  },
+  "language_package": {
+    "instructions_source": "localization/release-assets/安装说明.txt",
+    "instructions_archive_name": "安装说明.txt",
+    "modifies_upstream_source": false
+  },
+  "runtime_patch": {
+    "required": false,
+    "package_name": "Exile-UI-runtime-compat-{version}.zip",
+    "modifies_upstream_source": true,
+    "creates_backup": true,
+    "assets": [
+      {
+        "source": "localization/tools/apply_runtime_patch.ps1",
+        "archive_name": "apply-runtime-patch.ps1"
+      },
+      {
+        "source": "localization/tools/restore_runtime_patch.ps1",
+        "archive_name": "restore-runtime-patch.ps1"
+      },
+      {
+        "source": "localization/release-assets/install-runtime-patch.cmd",
+        "archive_name": "install-runtime-patch.cmd"
+      },
+      {
+        "source": "localization/release-assets/restore-runtime-patch.cmd",
+        "archive_name": "restore-runtime-patch.cmd"
+      },
+      {
+        "source": "localization/release-assets/兼容补丁说明.txt",
+        "archive_name": "兼容补丁说明.txt"
+      }
+    ]
+  },
+  "upstream_manifest_sha256": "8150370956c813d899b6693ddd07f135f0695f23d87467dfe7c65cee8248d3cc",
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "ok": true
+  },
+  "archives": {
+    "Exile-UI-zh-CN-v0.1.0-preview.6.zip": {
+      "sha256": "fe5a2f138880a27d0aae5ab0f76898eaa2136347ecccf3de1df656f6d0dad48a",
+      "size": 64540,
+      "members": {
+        "data/zh-CN/UI.txt": "ced96816ff2141cbb1a7c7f468ee970399bd4fa6de98c937f2649957e8960219",
+        "data/zh-CN/client.txt": "fbf857e316439adb90509e320d69504220864a887d1353878d94eb6d06273061",
+        "data/zh-CN/help tooltips.json": "04245c1850c51a94316d2743a9949278b206d292f6656375ee86ee50d9410c7d",
+        "data/zh-CN/[leveltracker] default guide.json": "2b0f2002cc7288616093ef83958937b59f8315a709212dad5266b3a0c855eb57",
+        "data/zh-CN/[leveltracker] areas.json": "8af864d1752bad3dee4c4b600bd7ca562de2d4cbab6d4674794361f78e7b89c0",
+        "安装说明.txt": "e58ec8b5f95d096a7e6692166bbcd06b8af58d9eb51105ecb3d6a5c4d68dda3f"
+      }
+    },
+    "Exile-UI-zh-TW-v0.1.0-preview.6.zip": {
+      "sha256": "57cf51a0357a7a2217f48a6c211794a06bf805e0298f2b89b8f077b30b1cb4cf",
+      "size": 64735,
+      "members": {
+        "data/zh-TW/UI.txt": "1f6b7127aff6ba6f51d8b47c089c59f655354bb9bdae3a6684ae575e2860b2c0",
+        "data/zh-TW/client.txt": "fbf857e316439adb90509e320d69504220864a887d1353878d94eb6d06273061",
+        "data/zh-TW/help tooltips.json": "07258058f99abcd14e2296860096d15d857b4b8d01557bb3af3a15d584ccc35a",
+        "data/zh-TW/[leveltracker] default guide.json": "2a938bf86f11cb3209ae85c70f3f231db73b8af011ee8db4d8f104f8c832a6c3",
+        "data/zh-TW/[leveltracker] areas.json": "923f047326a073658a7183b04d367a0939f64fbe2c182e0021624413b45f6d08",
+        "安装说明.txt": "e58ec8b5f95d096a7e6692166bbcd06b8af58d9eb51105ecb3d6a5c4d68dda3f"
+      }
+    },
+    "Exile-UI-zh-CN_zh-TW-v0.1.0-preview.6.zip": {
+      "sha256": "d323a2eb62ba703a0e3556c1677d2f1750695d39cb399fd6d80249eb13aaee93",
+      "size": 128418,
+      "members": {
+        "data/zh-CN/UI.txt": "ced96816ff2141cbb1a7c7f468ee970399bd4fa6de98c937f2649957e8960219",
+        "data/zh-CN/client.txt": "fbf857e316439adb90509e320d69504220864a887d1353878d94eb6d06273061",
+        "data/zh-CN/help tooltips.json": "04245c1850c51a94316d2743a9949278b206d292f6656375ee86ee50d9410c7d",
+        "data/zh-CN/[leveltracker] default guide.json": "2b0f2002cc7288616093ef83958937b59f8315a709212dad5266b3a0c855eb57",
+        "data/zh-CN/[leveltracker] areas.json": "8af864d1752bad3dee4c4b600bd7ca562de2d4cbab6d4674794361f78e7b89c0",
+        "data/zh-TW/UI.txt": "1f6b7127aff6ba6f51d8b47c089c59f655354bb9bdae3a6684ae575e2860b2c0",
+        "data/zh-TW/client.txt": "fbf857e316439adb90509e320d69504220864a887d1353878d94eb6d06273061",
+        "data/zh-TW/help tooltips.json": "07258058f99abcd14e2296860096d15d857b4b8d01557bb3af3a15d584ccc35a",
+        "data/zh-TW/[leveltracker] default guide.json": "2a938bf86f11cb3209ae85c70f3f231db73b8af011ee8db4d8f104f8c832a6c3",
+        "data/zh-TW/[leveltracker] areas.json": "923f047326a073658a7183b04d367a0939f64fbe2c182e0021624413b45f6d08",
+        "安装说明.txt": "e58ec8b5f95d096a7e6692166bbcd06b8af58d9eb51105ecb3d6a5c4d68dda3f"
+      }
+    },
+    "Exile-UI-runtime-compat-v0.1.0-preview.6.zip": {
+      "sha256": "abbbdc6c4c0aba319e3be4f468a9fd17c9e61782f348edd8896b0e3c56b193e4",
+      "size": 5059,
+      "members": {
+        "apply-runtime-patch.ps1": "40b27329e6ab85c4d8c0c3a9615649bd4a6740c4ed5c5743a2a9edf0a790dfbf",
+        "restore-runtime-patch.ps1": "08911c9f59b9276c61f54f747521a9b9a728cb0659712a5972988f4a52b84bc3",
+        "install-runtime-patch.cmd": "c638ccabd74cfe164e0bf570add09b420683949747f2cc5e9ef0aff58df61a18",
+        "restore-runtime-patch.cmd": "dfd22d62b4cf0b7f3cc605ca02ff2ab921a70329ba67924437d95017c47af6c9",
+        "兼容补丁说明.txt": "6c4f11a95cc2aedb003554a6270b8576b421efcf715e3a0c42e5e564f8f3c125"
+      },
+      "optional": true
+    }
+  }
+}

@@ -1,11 +1,15 @@
 param(
     [string]$ProjectRoot = (Resolve-Path (Join-Path $PSScriptRoot "..\..")).Path,
+    [string]$PatchToolsRoot = "",
     [string]$PatchArchive = ""
 )
 
 $ErrorActionPreference = "Stop"
 $tempBase = [IO.Path]::GetFullPath([IO.Path]::GetTempPath())
 $smokeRoot = Join-Path $tempBase ("Exile-UI-runtime-smoke-" + [guid]::NewGuid().ToString("N"))
+if ([string]::IsNullOrWhiteSpace($PatchToolsRoot)) {
+    $PatchToolsRoot = $ProjectRoot
+}
 
 try {
     New-Item -ItemType Directory -Path (Join-Path $smokeRoot "modules") -Force | Out-Null
@@ -17,8 +21,8 @@ try {
         $patchScript = Join-Path $smokeRoot "apply-runtime-patch.ps1"
         $restoreScript = Join-Path $smokeRoot "restore-runtime-patch.ps1"
     } else {
-        $patchScript = Join-Path $ProjectRoot "localization\tools\apply_runtime_patch.ps1"
-        $restoreScript = Join-Path $ProjectRoot "localization\tools\restore_runtime_patch.ps1"
+        $patchScript = Join-Path $PatchToolsRoot "localization\tools\apply_runtime_patch.ps1"
+        $restoreScript = Join-Path $PatchToolsRoot "localization\tools\restore_runtime_patch.ps1"
     }
 
     $before = (Get-FileHash -Algorithm SHA256 -LiteralPath (Join-Path $smokeRoot "modules\hotkeys.ahk")).Hash

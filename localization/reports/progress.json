@@ -1,9 +1,9 @@
 {
   "zh-CN": {
     "UI.txt": {
-      "total": 886,
+      "total": 887,
       "statuses": {
-        "reviewed": 886
+        "reviewed": 887
       }
     },
     "[leveltracker] default guide 2.json": {
@@ -63,9 +63,9 @@
       },
       "acts": {
         "1": {
-          "total": 63,
+          "total": 64,
           "statuses": {
-            "reviewed": 63
+            "reviewed": 64
           }
         },
         "2": {
@@ -75,9 +75,9 @@
           }
         },
         "3": {
-          "total": 90,
+          "total": 87,
           "statuses": {
-            "reviewed": 90
+            "reviewed": 87
           }
         },
         "4": {
@@ -87,15 +87,15 @@
           }
         },
         "5": {
-          "total": 36,
+          "total": 37,
           "statuses": {
-            "reviewed": 36
+            "reviewed": 37
           }
         },
         "6": {
-          "total": 62,
+          "total": 64,
           "statuses": {
-            "reviewed": 62
+            "reviewed": 64
           }
         },
         "7": {
@@ -105,9 +105,9 @@
           }
         },
         "8": {
-          "total": 71,
+          "total": 70,
           "statuses": {
-            "reviewed": 71
+            "reviewed": 70
           }
         },
         "9": {
@@ -133,18 +133,18 @@
       }
     },
     "help tooltips.json": {
-      "total": 1080,
+      "total": 1083,
       "statuses": {
-        "untranslated": 932,
-        "reviewed": 148
+        "untranslated": 930,
+        "reviewed": 153
       }
     }
   },
   "zh-TW": {
     "UI.txt": {
-      "total": 886,
+      "total": 887,
       "statuses": {
-        "reviewed": 886
+        "reviewed": 887
       }
     },
     "[leveltracker] default guide 2.json": {
@@ -204,9 +204,9 @@
       },
       "acts": {
         "1": {
-          "total": 63,
+          "total": 64,
           "statuses": {
-            "reviewed": 63
+            "reviewed": 64
           }
         },
         "2": {
@@ -216,9 +216,9 @@
           }
         },
         "3": {
-          "total": 90,
+          "total": 87,
           "statuses": {
-            "reviewed": 90
+            "reviewed": 87
           }
         },
         "4": {
@@ -228,15 +228,15 @@
           }
         },
         "5": {
-          "total": 36,
+          "total": 37,
           "statuses": {
-            "reviewed": 36
+            "reviewed": 37
           }
         },
         "6": {
-          "total": 62,
+          "total": 64,
           "statuses": {
-            "reviewed": 62
+            "reviewed": 64
           }
         },
         "7": {
@@ -246,9 +246,9 @@
           }
         },
         "8": {
-          "total": 71,
+          "total": 70,
           "statuses": {
-            "reviewed": 71
+            "reviewed": 70
           }
         },
         "9": {
@@ -274,10 +274,10 @@
       }
     },
     "help tooltips.json": {
-      "total": 1080,
+      "total": 1083,
       "statuses": {
-        "untranslated": 932,
-        "reviewed": 148
+        "untranslated": 930,
+        "reviewed": 153
       }
     }
   }

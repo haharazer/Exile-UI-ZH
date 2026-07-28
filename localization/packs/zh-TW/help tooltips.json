@@ -499,6 +499,9 @@
       "点击 <act #> 可暂停或继续计时",
       "重置方法：在首个区域或城镇中长按右键点击 <act #>"
     ],
+    "leveltracker timer flash": [
+      "暂停时计时器会闪烁，防止你忘记恢复计时"
+    ],
     "leveltracker fade-timer": [
       "延迟一段时间后自动隐藏浮层（城镇中除外）",
       "延迟时间：切换指南页面后的秒数",
@@ -929,8 +932,8 @@
       "hidden by default: hold down the <widget-key> to access it"
     ],
     "map-events enable": [
-      "displays notifications whenever certain map events spawn",
-      "examples: nameless seer, reflecting mist, infamous mercenary"
+      "发生特定事件时显示通知",
+      "例如：惡名傭兵、嫁接之血（即将）满值"
     ],
     "map-events enable event": [
       "click to enable/disable this event",
@@ -1565,8 +1568,9 @@
       "(/highlight)应用或撤销修改时也会重置指南进度"
     ],
     "skillsets": [
-      "可以停用单独的技能组，并自动将对应技能设为 <skip>",
-      "将鼠标移到右侧技能上时，对应技能组会高亮显示"
+      "可以停用单个技能组，并自动将对应技能石设为 <skip>",
+      "右键点击一个!已启用!的技能组，会把当前启用的技能组中仅属于该组的所有技能石移至第6章",
+      "(/highlight)这些只是简单的开关；之后在右侧所做的单项调整不会反映到这里"
     ]
   },
   "leveltrackerschematics": {
@@ -1609,6 +1613,9 @@
     ],
     "reset": [
       "click to reset image modifications and selections/discards for this zone"
+    ],
+    "reset all": [
+      "点击即可重置所有区域的图片修改及选择/排除状态"
     ],
     "rotate": [
       "click: rotate 90 degrees\nr-click: rotate -90 degrees",

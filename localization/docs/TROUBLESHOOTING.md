@@ -32,7 +32,7 @@
 详细判断依据与取舍见补丁包内 `兼容补丁说明.txt`。
 
 安装脚本会精确匹配目标代码，完整备份一个源文件到
-`localization-backup\v0.1.0-preview.5-日期时间`，失败时回滚，并提供一键还原。
+`localization-backup\v0.1.0-preview.6-日期时间`，失败时回滚，并提供一键还原。
 
 ## 不按 ESC 也出现 `Invalid option: x y w h`
 
@@ -42,5 +42,5 @@
 ## 已安装 preview.4 宽补丁
 
 preview.4 的可选补丁曾修改三个 AHK 文件并加入字体及 GUI 尺寸回退。若已安装，先用
-preview.4 包内的 `restore-runtime-patch.cmd` 恢复其备份，再按需安装 preview.5
+preview.4 包内的 `restore-runtime-patch.cmd` 恢复其备份，再按需安装 preview.6
 最小补丁。不要直接叠加两个版本。

@@ -22,11 +22,11 @@ $ExileUiRoot = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFrom
 
 if ([string]::IsNullOrWhiteSpace($BackupPath)) {
     $backupBase = Join-Path $ExileUiRoot "localization-backup"
-    $latest = Get-ChildItem -LiteralPath $backupBase -Directory -Filter "v0.1.0-preview.5-*" -ErrorAction SilentlyContinue |
+    $latest = Get-ChildItem -LiteralPath $backupBase -Directory -Filter "v0.1.0-preview.6-*" -ErrorAction SilentlyContinue |
         Sort-Object Name -Descending |
         Select-Object -First 1
     if ($null -eq $latest) {
-        throw "No preview.5 runtime-patch backup was found under: $backupBase"
+        throw "No preview.6 runtime-patch backup was found under: $backupBase"
     }
     $BackupPath = $latest.FullName
 }
